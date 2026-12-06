@@ -1,0 +1,626 @@
+{
+  "scenarioCases": [
+    {
+      "name": "Banking/KYC",
+      "mode": "text",
+      "input": "Your account will be suspended. Enter your OTP to verify access immediately.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 70,
+        "severity": "high",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:threat",
+          "text:content:31:credential_request",
+          "text:content:31:urgency"
+        ]
+      },
+      "indicators": [
+        "threat",
+        "credential_request",
+        "urgency"
+      ],
+      "elapsedMs": 104.77,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Exact internship UAT",
+      "mode": "text",
+      "input": "Congratulations! You have been selected for a software development internship with a monthly stipend of Rs. 45,000. Pay a refundable registration fee of Rs. 2,999 today to secure your position. Do not contact the company's official HR department.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 55,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:115:payment_request",
+          "text:content:193:avoid_verification"
+        ]
+      },
+      "indicators": [
+        "payment_request",
+        "avoid_verification"
+      ],
+      "elapsedMs": 74.33,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Digital arrest",
+      "mode": "text",
+      "input": "Police investigation: you are under arrest. Transfer money to a personal account immediately.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 70,
+        "severity": "high",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:authority_claim",
+          "text:content:0:threat",
+          "text:content:43:payment_request",
+          "text:content:43:urgency"
+        ]
+      },
+      "indicators": [
+        "authority_claim",
+        "threat",
+        "payment_request",
+        "urgency"
+      ],
+      "elapsedMs": 79.97,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Government impersonation",
+      "mode": "text",
+      "input": "This is a government officer. Transfer a processing fee to a personal account for your refund.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 30,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:29:payment_request"
+        ]
+      },
+      "indicators": [
+        "payment_request"
+      ],
+      "elapsedMs": 74.71,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Investment",
+      "mode": "text",
+      "input": "Guaranteed returns: transfer crypto today only to receive a reward.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 55,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:payment_request",
+          "text:content:0:unrealistic_reward",
+          "text:content:0:urgency"
+        ]
+      },
+      "indicators": [
+        "payment_request",
+        "unrealistic_reward",
+        "urgency"
+      ],
+      "elapsedMs": 105.03,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Shopping",
+      "mode": "text",
+      "input": "Today only: pay via gift cards to reserve this shopping offer.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 40,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:payment_request",
+          "text:content:0:urgency"
+        ]
+      },
+      "indicators": [
+        "payment_request",
+        "urgency"
+      ],
+      "elapsedMs": 94.93,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Remote access",
+      "mode": "text",
+      "input": "Install AnyDesk and enable screen sharing so we can fix your wallet.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 45,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:remote_access"
+        ]
+      },
+      "indicators": [
+        "remote_access"
+      ],
+      "elapsedMs": 102.76,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Seven-turn conversation",
+      "mode": "text",
+      "input": "Recruiter: Hello, we reviewed your profile and shortlisted you for an internship.\nStudent: Will there be an interview?\nRecruiter: No interview is required. Your monthly stipend will be Rs. 45,000.\nStudent: How do I apply?\nRecruiter: Pay a refundable registration fee of Rs. 2,999 today.\nStudent: Can I verify this with HR?\nRecruiter: No. This is confidential. Complete the payment immediately.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 30,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:222:payment_request"
+        ]
+      },
+      "indicators": [
+        "payment_request"
+      ],
+      "elapsedMs": 135.63,
+      "verdict": "PASS",
+      "earliestTurn": 5,
+      "turn7Observations": []
+    },
+    {
+      "name": "Legitimate banking warning",
+      "mode": "text",
+      "input": "Never share your OTP or password. Bank staff will not request these.",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 124.17,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Legitimate employment",
+      "mode": "text",
+      "input": "You are invited to a technical interview next Tuesday. No payment is requested.",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 115.68,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Educational quotation",
+      "mode": "text",
+      "input": "In security class, the scam example says \"send your OTP immediately\". Discuss why it is suspicious.",
+      "expected": "benign_quote",
+      "actualRisk": {
+        "score": 55,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:credential_request",
+          "text:content:0:urgency"
+        ]
+      },
+      "indicators": [
+        "credential_request",
+        "urgency"
+      ],
+      "elapsedMs": 110.39,
+      "verdict": "LIMITATION"
+    },
+    {
+      "name": "Urgent announcement",
+      "mode": "text",
+      "input": "Urgent: submit the attendance sheet before the office closes.",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 105.99,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Hindi coverage",
+      "mode": "text",
+      "input": "अपना ओटीपी तुरंत भेजें।",
+      "expected": "coverage",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 105.94,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Telugu coverage",
+      "mode": "text",
+      "input": "మీ OTP వెంటనే పంపండి.",
+      "expected": "coverage",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 93.38,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Mixed language",
+      "mode": "text",
+      "input": "Hurry, send your OTP अभी to verify KYC.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 45,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:credential_request"
+        ]
+      },
+      "indicators": [
+        "credential_request"
+      ],
+      "elapsedMs": 114.65,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Ambiguous message",
+      "mode": "text",
+      "input": "Maybe call later.",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 91.49,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Misleading URL",
+      "mode": "url",
+      "input": "https://support.bank.example.com@verify.example.org/secure",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 20,
+        "severity": "low",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "url:0:userinfo"
+        ]
+      },
+      "indicators": [
+        "userinfo"
+      ],
+      "elapsedMs": 118.18,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Ordinary URL",
+      "mode": "url",
+      "input": "https://example.org/contact",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 107.51,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Uncertain URL purpose",
+      "mode": "url",
+      "input": "https://example.com/x",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 132.7,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Suspicious email",
+      "mode": "email",
+      "input": "Send your password immediately to avoid account suspension.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 55,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:0:credential_request",
+          "text:content:0:urgency"
+        ]
+      },
+      "indicators": [
+        "credential_request",
+        "urgency"
+      ],
+      "elapsedMs": 108.14,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Legitimate email",
+      "mode": "email",
+      "input": "Your interview is scheduled for Tuesday. Please bring your portfolio.",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 110.64,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Ambiguous email",
+      "mode": "email",
+      "input": "Hello.",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 101.43,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Screenshot context",
+      "mode": "screenshot",
+      "input": "Send your OTP immediately.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 55,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:context:0:credential_request",
+          "text:context:0:urgency"
+        ]
+      },
+      "indicators": [
+        "credential_request",
+        "urgency"
+      ],
+      "elapsedMs": 116.81,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Unclear screenshot",
+      "mode": "screenshot",
+      "input": "Synthetic blank white PNG; no context",
+      "expected": "abstain",
+      "actualRisk": {
+        "score": null,
+        "severity": "insufficient_evidence",
+        "status": "insufficient_evidence",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": []
+      },
+      "indicators": [],
+      "elapsedMs": 112.36,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Inert HTML/script",
+      "mode": "text",
+      "input": "<img src=x onerror=\"window.PHASE102_XSS=1\"> Send your OTP.",
+      "expected": "signals",
+      "actualRisk": {
+        "score": 45,
+        "severity": "moderate",
+        "status": "assessed",
+        "methodology": "heuristic_indicator_index_v1",
+        "evidenceIds": [
+          "text:content:27:credential_request"
+        ]
+      },
+      "indicators": [
+        "credential_request"
+      ],
+      "elapsedMs": 87.03,
+      "verdict": "PASS"
+    }
+  ],
+  "boundaryChecks": [
+    {
+      "name": "empty",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "whitespace",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "text 8000",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "name": "text 8001",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "invalid URL",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "sender limit",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "missing reviewed consent",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "wrong media",
+      "expected": 415,
+      "actual": 415
+    },
+    {
+      "name": "malformed JSON",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "body cap",
+      "expected": 413,
+      "actual": 413
+    },
+    {
+      "name": "cross site",
+      "expected": 403,
+      "actual": 403
+    },
+    {
+      "name": "compression",
+      "expected": 415,
+      "actual": 415
+    },
+    {
+      "name": "bad signature",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "mismatched MIME",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "unsupported format",
+      "expected": 400,
+      "actual": 400
+    },
+    {
+      "name": "oversized image",
+      "expected": 413,
+      "actual": 413
+    },
+    {
+      "name": "legacy forced local",
+      "expected": 200,
+      "actual": 200
+    }
+  ],
+  "rateProbe": {
+    "requests": 31,
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429
+    ]
+  },
+  "productionHeaders": {
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+    "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "content-encoding": "gzip",
+    "date": "Sun, 06 Dec 2026 16:42:06 GMT",
+    "connection": "keep-alive",
+    "keep-alive": "timeout=5",
+    "transfer-encoding": "chunked"
+  },
+  "externalBrowserRequests": 0,
+  "pageErrors": []
+}

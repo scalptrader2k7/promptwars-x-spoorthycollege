@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { ZodType } from "zod";
+import { BodyError, readBoundedBody } from "./bounded-body";
 
 export const DEFAULT_MAX_BODY_BYTES = 32_000;
 
@@ -17,7 +18,7 @@ export async function parseJsonRequest<T>(
   maxBytes = DEFAULT_MAX_BODY_BYTES,
 ): Promise<GuardResult<T>> {
   const contentType = request.headers.get("content-type");
-  if (!contentType?.toLowerCase().includes("application/json")) {
+  if (contentType?.split(";")[0]?.trim().toLowerCase() !== "application/json") {
     return {
       ok: false,
       response: NextResponse.json(
@@ -40,7 +41,7 @@ export async function parseJsonRequest<T>(
 
   let parsedBody: unknown;
   try {
-    const raw = await request.text();
+    const raw = new TextDecoder("utf-8", { fatal: true }).decode(await readBoundedBody(request, maxBytes));
     if (new TextEncoder().encode(raw).length > maxBytes) {
       return {
         ok: false,
@@ -51,7 +52,8 @@ export async function parseJsonRequest<T>(
       };
     }
     parsedBody = JSON.parse(raw);
-  } catch {
+  } catch (error) {
+    if (error instanceof BodyError) return { ok: false, response: NextResponse.json({ error: error.message }, { status: error.status }) };
     return {
       ok: false,
       response: NextResponse.json(

@@ -1,0 +1,13 @@
+{
+  "version": "phase74-policy-v1",
+  "positiveScoreThreshold": 15,
+  "negativeRule": "assessed score below 15 or validated no_indicators",
+  "abstentionRule": "insufficient_evidence, provider error, missing result; never classify errors as legitimate",
+  "safeBrowsing": false,
+  "sharedGeminiCall": true,
+  "localUrlHints": false,
+  "retries": 0,
+  "latencyQuantile": "nearest rank; median arithmetic midpoint",
+  "primaryPopulation": "90 definitive cases; ambiguous cases separate",
+  "authorship": "Frozen before any detector/model evaluation; no tuning against predictions."
+}

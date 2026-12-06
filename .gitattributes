@@ -1,0 +1,4 @@
+# Preserve release-verified bytes and frozen benchmark checksums across platforms.
+* -text
+# Accept CRLF while still rejecting trailing whitespace and extra EOF blank lines.
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

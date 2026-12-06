@@ -1,3 +1,4 @@
+import "server-only";
 import { GoogleGenAI } from "@google/genai";
 import {
   ANALYSIS_DISCLAIMER,
@@ -9,7 +10,7 @@ import {
 } from "@/lib/analysis-schema";
 import { createFallbackAnalysis } from "@/lib/fallback";
 
-export const DEFAULT_GEMINI_MODEL = "gemini-2.5-flash";
+export const DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite";
 
 export const SYSTEM_INSTRUCTION = `You are a structured analysis assistant.
 Use only the supplied inputText and optional context.

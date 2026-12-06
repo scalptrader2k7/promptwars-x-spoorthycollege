@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
-import { isFirebaseAdminConfigured } from "@/lib/firebase-admin";
-import { isFirebaseClientConfigured } from "@/lib/firebase-client";
+import { providerReadiness } from "@/lib/server/readiness";
 
 export const runtime = "nodejs";
 
@@ -9,9 +8,10 @@ export async function GET() {
     status: "ok",
     services: {
       geminiConfigured: Boolean(process.env.GEMINI_API_KEY),
-      firebaseClientConfigured: isFirebaseClientConfigured(),
-      firebaseAdminConfigured: isFirebaseAdminConfigured(),
+      scamGeminiCheck: "not_assessed",
+      safeBrowsingCheck: "not_assessed",
     },
+    providers: { gemini: providerReadiness("gemini"), safeBrowsing: providerReadiness("safe_browsing") },
     timestamp: new Date().toISOString(),
-  });
+  }, { headers: { "Cache-Control": "no-store" } });
 }

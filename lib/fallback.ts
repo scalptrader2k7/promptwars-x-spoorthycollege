@@ -33,7 +33,9 @@ export function createFallbackAnalysis(
       "Output conforms to the strict application schema for safe UI rendering.",
     ],
     actionItems: [
-      "Configure GEMINI_API_KEY in .env.local to enable live Gemini responses.",
+      reason === "demo_mode"
+        ? "Review the privacy disclosure and explicitly opt in before using external scam analysis."
+        : "Configure GEMINI_API_KEY in .env.local to enable live Gemini responses.",
       "Review structured items before persisting or acting on them.",
     ],
     confidence: "medium",

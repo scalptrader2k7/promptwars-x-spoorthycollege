@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T12:49:58.815440+00:00",
+  "title": "Design System: AI Scam Shield",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Midnight Background",
+        "canonical": "#060318",
+        "tonalRamp": [
+          "oklch(15% 0.0122 286.46)",
+          "oklch(26% 0.0317 286.46)",
+          "oklch(37% 0.0439 286.46)",
+          "oklch(48% 0.0488 286.46)",
+          "oklch(60% 0.0488 286.46)",
+          "oklch(72% 0.0415 286.46)",
+          "oklch(84% 0.0244 286.46)",
+          "oklch(95% 0.0073 286.46)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Purple Surface",
+        "canonical": "#0D0C22",
+        "tonalRamp": [
+          "oklch(15% 0.0112 282.60)",
+          "oklch(26% 0.0290 282.60)",
+          "oklch(37% 0.0402 282.60)",
+          "oklch(48% 0.0447 282.60)",
+          "oklch(60% 0.0447 282.60)",
+          "oklch(72% 0.0380 282.60)",
+          "oklch(84% 0.0223 282.60)",
+          "oklch(95% 0.0067 282.60)"
+        ]
+      },
+      "surface-neutral": {
+        "role": "neutral",
+        "displayName": "Neutral Surface",
+        "canonical": "#1A1A1A",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(48% 0.0000 89.88)",
+          "oklch(60% 0.0000 89.88)",
+          "oklch(72% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "interactive": {
+        "role": "neutral",
+        "displayName": "Interactive Purple",
+        "canonical": "#201C32",
+        "tonalRamp": [
+          "oklch(15% 0.0104 291.32)",
+          "oklch(26% 0.0270 291.32)",
+          "oklch(37% 0.0374 291.32)",
+          "oklch(48% 0.0415 291.32)",
+          "oklch(60% 0.0415 291.32)",
+          "oklch(72% 0.0353 291.32)",
+          "oklch(84% 0.0208 291.32)",
+          "oklch(95% 0.0062 291.32)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Structural Border",
+        "canonical": "#3D3D4E",
+        "tonalRamp": [
+          "oklch(15% 0.0073 284.88)",
+          "oklch(26% 0.0189 284.88)",
+          "oklch(37% 0.0262 284.88)",
+          "oklch(48% 0.0291 284.88)",
+          "oklch(60% 0.0291 284.88)",
+          "oklch(72% 0.0247 284.88)",
+          "oklch(84% 0.0145 284.88)",
+          "oklch(95% 0.0044 284.88)"
+        ]
+      },
+      "border-secondary": {
+        "role": "neutral",
+        "displayName": "Structural Border",
+        "canonical": "#3A3546",
+        "tonalRamp": [
+          "oklch(15% 0.0075 298.27)",
+          "oklch(26% 0.0195 298.27)",
+          "oklch(37% 0.0270 298.27)",
+          "oklch(48% 0.0301 298.27)",
+          "oklch(60% 0.0301 298.27)",
+          "oklch(72% 0.0255 298.27)",
+          "oklch(84% 0.0150 298.27)",
+          "oklch(95% 0.0045 298.27)"
+        ]
+      },
+      "magenta": {
+        "role": "primary",
+        "displayName": "Identity Magenta",
+        "canonical": "#EA4C89",
+        "tonalRamp": [
+          "oklch(15% 0.0450 0.71)",
+          "oklch(26% 0.1170 0.71)",
+          "oklch(37% 0.1620 0.71)",
+          "oklch(48% 0.1800 0.71)",
+          "oklch(60% 0.1800 0.71)",
+          "oklch(72% 0.1530 0.71)",
+          "oklch(84% 0.0900 0.71)",
+          "oklch(95% 0.0270 0.71)"
+        ]
+      },
+      "violet": {
+        "role": "primary",
+        "displayName": "Identity Violet",
+        "canonical": "#9333EA",
+        "tonalRamp": [
+          "oklch(15% 0.0450 302.32)",
+          "oklch(26% 0.1170 302.32)",
+          "oklch(37% 0.1620 302.32)",
+          "oklch(48% 0.1800 302.32)",
+          "oklch(60% 0.1800 302.32)",
+          "oklch(72% 0.1530 302.32)",
+          "oklch(84% 0.0900 302.32)",
+          "oklch(95% 0.0270 302.32)"
+        ]
+      },
+      "violet-light": {
+        "role": "primary",
+        "displayName": "Light Violet",
+        "canonical": "#A855F7",
+        "tonalRamp": [
+          "oklch(15% 0.0450 303.90)",
+          "oklch(26% 0.1170 303.90)",
+          "oklch(37% 0.1620 303.90)",
+          "oklch(48% 0.1800 303.90)",
+          "oklch(60% 0.1800 303.90)",
+          "oklch(72% 0.1530 303.90)",
+          "oklch(84% 0.0900 303.90)",
+          "oklch(95% 0.0270 303.90)"
+        ]
+      },
+      "purple-muted": {
+        "role": "neutral",
+        "displayName": "Muted Purple",
+        "canonical": "#655C7A",
+        "tonalRamp": [
+          "oklch(15% 0.0121 298.37)",
+          "oklch(26% 0.0314 298.37)",
+          "oklch(37% 0.0435 298.37)",
+          "oklch(48% 0.0483 298.37)",
+          "oklch(60% 0.0483 298.37)",
+          "oklch(72% 0.0411 298.37)",
+          "oklch(84% 0.0242 298.37)",
+          "oklch(95% 0.0073 298.37)"
+        ]
+      },
+      "highlight": {
+        "role": "primary",
+        "displayName": "Pale Highlight",
+        "canonical": "#F6D9FB",
+        "tonalRamp": [
+          "oklch(15% 0.0137 321.29)",
+          "oklch(26% 0.0357 321.29)",
+          "oklch(37% 0.0495 321.29)",
+          "oklch(48% 0.0550 321.29)",
+          "oklch(60% 0.0550 321.29)",
+          "oklch(72% 0.0467 321.29)",
+          "oklch(84% 0.0275 321.29)",
+          "oklch(95% 0.0082 321.29)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Primary Ink",
+        "canonical": "#FFF",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(37% 0.0000 89.88)",
+          "oklch(48% 0.0000 89.88)",
+          "oklch(60% 0.0000 89.88)",
+          "oklch(72% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Text",
+        "canonical": "#DBDBDE",
+        "tonalRamp": [
+          "oklch(15% 0.0010 286.32)",
+          "oklch(26% 0.0026 286.32)",
+          "oklch(37% 0.0037 286.32)",
+          "oklch(48% 0.0041 286.32)",
+          "oklch(60% 0.0041 286.32)",
+          "oklch(72% 0.0035 286.32)",
+          "oklch(84% 0.0020 286.32)",
+          "oklch(95% 0.0006 286.32)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Text",
+        "canonical": "#9E9EA7",
+        "tonalRamp": [
+          "oklch(15% 0.0032 286.06)",
+          "oklch(26% 0.0084 286.06)",
+          "oklch(37% 0.0117 286.06)",
+          "oklch(48% 0.0130 286.06)",
+          "oklch(60% 0.0130 286.06)",
+          "oklch(72% 0.0110 286.06)",
+          "oklch(84% 0.0065 286.06)",
+          "oklch(95% 0.0019 286.06)"
+        ]
+      },
+      "critical": {
+        "role": "neutral",
+        "displayName": "Critical Risk",
+        "canonical": "#EF4444",
+        "tonalRamp": [
+          "oklch(15% 0.0450 25.33)",
+          "oklch(26% 0.1170 25.33)",
+          "oklch(37% 0.1620 25.33)",
+          "oklch(48% 0.1800 25.33)",
+          "oklch(60% 0.1800 25.33)",
+          "oklch(72% 0.1530 25.33)",
+          "oklch(84% 0.0900 25.33)",
+          "oklch(95% 0.0270 25.33)"
+        ]
+      },
+      "high": {
+        "role": "neutral",
+        "displayName": "High Risk / Failed Coverage",
+        "canonical": "#F97316",
+        "tonalRamp": [
+          "oklch(15% 0.0450 47.60)",
+          "oklch(26% 0.1170 47.60)",
+          "oklch(37% 0.1620 47.60)",
+          "oklch(48% 0.1800 47.60)",
+          "oklch(60% 0.1800 47.60)",
+          "oklch(72% 0.1530 47.60)",
+          "oklch(84% 0.0900 47.60)",
+          "oklch(95% 0.0270 47.60)"
+        ]
+      },
+      "moderate": {
+        "role": "neutral",
+        "displayName": "Moderate Risk / Incomplete Evaluation",
+        "canonical": "#FACC15",
+        "tonalRamp": [
+          "oklch(15% 0.0433 91.94)",
+          "oklch(26% 0.1125 91.94)",
+          "oklch(37% 0.1558 91.94)",
+          "oklch(48% 0.1731 91.94)",
+          "oklch(60% 0.1731 91.94)",
+          "oklch(72% 0.1471 91.94)",
+          "oklch(84% 0.0866 91.94)",
+          "oklch(95% 0.0260 91.94)"
+        ]
+      },
+      "low": {
+        "role": "neutral",
+        "displayName": "Low Detected Risk",
+        "canonical": "#4CEA95",
+        "tonalRamp": [
+          "oklch(15% 0.0445 155.38)",
+          "oklch(26% 0.1157 155.38)",
+          "oklch(37% 0.1603 155.38)",
+          "oklch(48% 0.1781 155.38)",
+          "oklch(60% 0.1781 155.38)",
+          "oklch(72% 0.1514 155.38)",
+          "oklch(84% 0.0890 155.38)",
+          "oklch(95% 0.0267 155.38)"
+        ]
+      },
+      "unknown": {
+        "role": "neutral",
+        "displayName": "Unknown Risk",
+        "canonical": "#B8B8C5",
+        "tonalRamp": [
+          "oklch(15% 0.0046 285.97)",
+          "oklch(26% 0.0119 285.97)",
+          "oklch(37% 0.0164 285.97)",
+          "oklch(48% 0.0182 285.97)",
+          "oklch(60% 0.0182 285.97)",
+          "oklch(72% 0.0155 285.97)",
+          "oklch(84% 0.0091 285.97)",
+          "oklch(95% 0.0027 285.97)"
+        ]
+      },
+      "danger": {
+        "role": "neutral",
+        "displayName": "Input Error",
+        "canonical": "#FF8E9E",
+        "tonalRamp": [
+          "oklch(15% 0.0342 11.77)",
+          "oklch(26% 0.0890 11.77)",
+          "oklch(37% 0.1233 11.77)",
+          "oklch(48% 0.1370 11.77)",
+          "oklch(60% 0.1370 11.77)",
+          "oklch(72% 0.1164 11.77)",
+          "oklch(84% 0.0685 11.77)",
+          "oklch(95% 0.0205 11.77)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Lavender Accent",
+        "canonical": "#D8ABFF",
+        "tonalRamp": [
+          "oklch(15% 0.0311 308.34)",
+          "oklch(26% 0.0809 308.34)",
+          "oklch(37% 0.1120 308.34)",
+          "oklch(48% 0.1244 308.34)",
+          "oklch(60% 0.1244 308.34)",
+          "oklch(72% 0.1058 308.34)",
+          "oklch(84% 0.0622 308.34)",
+          "oklch(95% 0.0187 308.34)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Keyboard Focus",
+        "canonical": "#E5B9FF",
+        "tonalRamp": [
+          "oklch(15% 0.0265 312.63)",
+          "oklch(26% 0.0689 312.63)",
+          "oklch(37% 0.0953 312.63)",
+          "oklch(48% 0.1059 312.63)",
+          "oklch(60% 0.1059 312.63)",
+          "oklch(72% 0.0900 312.63)",
+          "oklch(84% 0.0530 312.63)",
+          "oklch(95% 0.0159 312.63)"
+        ]
+      },
+      "control-border": {
+        "role": "neutral",
+        "displayName": "Control Boundary",
+        "canonical": "#7B648E",
+        "tonalRamp": [
+          "oklch(15% 0.0173 309.13)",
+          "oklch(26% 0.0451 309.13)",
+          "oklch(37% 0.0625 309.13)",
+          "oklch(48% 0.0694 309.13)",
+          "oklch(60% 0.0694 309.13)",
+          "oklch(72% 0.0590 309.13)",
+          "oklch(84% 0.0347 309.13)",
+          "oklch(95% 0.0104 309.13)"
+        ]
+      },
+      "control-border-hover": {
+        "role": "neutral",
+        "displayName": "Control Hover Boundary",
+        "canonical": "#B48BD3",
+        "tonalRamp": [
+          "oklch(15% 0.0279 309.80)",
+          "oklch(26% 0.0725 309.80)",
+          "oklch(37% 0.1003 309.80)",
+          "oklch(48% 0.1115 309.80)",
+          "oklch(60% 0.1115 309.80)",
+          "oklch(72% 0.0948 309.80)",
+          "oklch(84% 0.0557 309.80)",
+          "oklch(95% 0.0167 309.80)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page heading",
+        "purpose": "28px, reducing to 25px below 768px."
+      },
+      "title": {
+        "displayName": "Panel heading",
+        "purpose": "18px shared panel heading; compact toolbar and matrix exceptions are documented."
+      },
+      "risk-index": {
+        "displayName": "Heuristic risk index",
+        "purpose": "Tabular numerals, reducing to 40px on mobile; never a fraud probability."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "160ms ease",
+        "purpose": "Links and control color changes; other controls inherit the CSS default ease."
+      },
+      {
+        "name": "pressed-offset",
+        "value": "translateY(1px)",
+        "purpose": "Primary and secondary buttons while active."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }",
+        "purpose": "Source reduced-motion behavior."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "min-width: 1600px"
+      },
+      {
+        "name": "single-column",
+        "value": "max-width: 1199px"
+      },
+      {
+        "name": "mobile",
+        "value": "max-width: 767px"
+      },
+      {
+        "name": "narrow",
+        "value": "max-width: 360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Analyze",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The scanner's only primary action; preview is inert.",
+      "html": "<button type=\"button\" class=\"ds-primary\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3H4v4m12-4h4v4M4 17v4h4m12-4v4h-4M3 12h18\"/><path d=\"M8 8h8v8H8z\"/></svg>Analyze</button>",
+      "css": ".ds-primary{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;min-height:44px;padding:11px 16px;border-radius:var(--radius-sm);font-size:13px;font-weight:600;line-height:1.6;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:background-color 160ms,border-color 160ms,transform 160ms,color 160ms;background:#A2378F;background-image:linear-gradient(120deg,#7430B5,#A12557);border:1px solid #C878CB;color:var(--ink)}.ds-primary:hover{background-image:linear-gradient(120deg,#8541C6,#B23668);border-color:var(--highlight)}.ds-primary:focus-visible{outline:2px solid var(--focus);outline-offset:4px}.ds-primary:active{transform:translateY(1px)}.ds-primary:disabled{opacity:.58;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none;animation:none;scroll-behavior:auto}}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Clear, cancel and screenshot removal share this treatment.",
+      "html": "<button type=\"button\" class=\"ds-secondary\">Clear / new scan</button>",
+      "css": ".ds-secondary{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;min-height:44px;padding:11px 16px;border-radius:var(--radius-sm);font-size:13px;font-weight:600;line-height:1.6;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:background-color 160ms,border-color 160ms,transform 160ms,color 160ms;background:var(--interactive);border:1px solid var(--control-border);color:var(--secondary)}.ds-secondary:hover{background:#30243F;border-color:var(--control-border-hover);color:var(--ink)}.ds-secondary:focus-visible{outline:2px solid var(--focus);outline-offset:4px}.ds-secondary:active{transform:translateY(1px)}.ds-secondary:disabled{opacity:.58;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-secondary{transition:none;animation:none;scroll-behavior:auto}}"
+    },
+    {
+      "name": "Message field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Native labels, names, autocomplete-off and explicit focus support suspicious text entry.",
+      "html": "<label class=\"ds-label\" for=\"ds-content\">Message or suspicious text</label><textarea class=\"ds-field\" id=\"ds-content\" name=\"content\" autocomplete=\"off\" aria-describedby=\"ds-field-hint\" rows=\"7\" maxlength=\"8000\"></textarea><p class=\"ds-hint\" id=\"ds-field-hint\">Remove personal information before analysis.</p>",
+      "css": ".ds-label{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;display:block;font-size:14px;font-weight:500;color:var(--secondary)}.ds-field{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;display:block;width:100%;min-height:172px;resize:vertical;padding:12px 14px;margin-top:8px;background:#0A081C;color:var(--ink);border:1px solid var(--control-border);border-radius:var(--radius-sm);font-size:14px;line-height:1.7;caret-color:var(--highlight);transition:border-color 160ms,background-color 160ms}.ds-field:hover{border-color:var(--control-border-hover)}.ds-field:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-color:var(--violet-light)}.ds-field[aria-invalid=true]{border-color:var(--danger)}.ds-hint{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:8px}@media(prefers-reduced-motion:reduce){.ds-label{transition:none;animation:none;scroll-behavior:auto}.ds-hint{transition:none;animation:none;scroll-behavior:auto}.ds-field{transition:none;animation:none;scroll-behavior:auto}}"
+    },
+    {
+      "name": "Workspace navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Current-route state stays explicit with aria-current.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Workspace preview\"><a class=\"ds-nav-link\" href=\"/\" aria-current=\"page\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3H4v4m12-4h4v4M4 17v4h4m12-4v4h-4M3 12h18\"/><path d=\"M8 8h8v8H8z\"/></svg>Scanner</a><a class=\"ds-nav-link\" href=\"/benchmark\">Benchmark</a></nav>",
+      "css": ".ds-nav{display:grid;gap:8px}.ds-nav-link{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;display:flex;align-items:center;gap:12px;min-height:46px;padding:10px 14px;color:var(--muted);border:1px solid transparent;border-radius:var(--radius-sm);text-decoration:none;font-size:14px;font-weight:500;transition:background-color 160ms,color 160ms}.ds-nav-link:hover{background:var(--interactive);color:var(--ink)}.ds-nav-link[aria-current=page]{background:#241638;color:var(--highlight);border-color:var(--control-border)}.ds-nav-link[aria-current=page] svg{color:#D394FF}.ds-nav-link:focus-visible{outline:2px solid var(--focus);outline-offset:4px}@media(max-width:767px){.ds-nav{display:flex;gap:12px}.ds-nav-link{min-height:44px;padding:8px 14px}}@media(prefers-reduced-motion:reduce){.ds-nav-link{transition:none;animation:none;scroll-behavior:auto}.ds-nav{transition:none;animation:none;scroll-behavior:auto}}"
+    },
+    {
+      "name": "Tactic tag",
+      "kind": "chip",
+      "refersTo": "tactic-tag",
+      "description": "Descriptive tactic metadata, with no implied filter action.",
+      "html": "<ul class=\"ds-tags\" aria-label=\"Tactic label preview\"><li class=\"ds-tag\">Evidence-linked tactic</li></ul>",
+      "css": ".ds-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.ds-tag{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;border:1px solid #4B335E;border-radius:4px;padding:5px 9px;background:#21142F;color:var(--highlight);font-size:11px;line-height:1.6}@media(prefers-reduced-motion:reduce){.ds-tags{transition:none;animation:none;scroll-behavior:auto}.ds-tag{transition:none;animation:none;scroll-behavior:auto}}"
+    },
+    {
+      "name": "Evidence panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "A shared border-defined working container, without shadow.",
+      "html": "<section class=\"ds-panel\" aria-labelledby=\"ds-panel-title\"><h2 class=\"ds-panel-title\" id=\"ds-panel-title\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3 4.5 6v5.5c0 4.5 3.4 7.8 7.5 9.5 4.1-1.7 7.5-5 7.5-9.5V6L12 3Z\"/><path d=\"m8.5 12 2.3 2.3 4.7-5\"/></svg>Evidence and limitations</h2><p class=\"ds-panel-copy\">No assessment is supplied in this component preview.</p></section>",
+      "css": ".ds-panel{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;background:var(--surface);color:var(--ink);border:1px solid var(--border-secondary);border-radius:var(--radius);padding:24px;min-width:0;overflow-wrap:anywhere}.ds-panel-title{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:18px;font-weight:620;line-height:1.35;letter-spacing:-.02em;margin:0}.ds-panel-title svg{color:var(--accent)}.ds-panel-copy{color:var(--secondary);font-size:13px;line-height:1.7;max-width:78ch;margin-top:16px}@media(min-width:1600px){.ds-panel{padding:28px}}@media(max-width:767px){.ds-panel{padding:20px}}@media(max-width:360px){.ds-panel{padding:16px}}@media(prefers-reduced-motion:reduce){.ds-panel-title{transition:none;animation:none;scroll-behavior:auto}.ds-panel-copy{transition:none;animation:none;scroll-behavior:auto}.ds-panel{transition:none;animation:none;scroll-behavior:auto}}"
+    },
+    {
+      "name": "Comparison table",
+      "kind": "custom",
+      "refersTo": "comparison-table",
+      "description": "Visible instruction outside a labelled keyboard-scrollable region; preview has no measured data.",
+      "html": "<p class=\"ds-table-hint\" id=\"ds-table-hint\">Scroll sideways to see every mode. Focus the table and use the arrow keys, or swipe on touch screens.</p><div class=\"ds-scroll\" role=\"region\" aria-label=\"Detection performance comparison preview\" aria-describedby=\"ds-table-hint\" tabindex=\"0\"><table class=\"ds-table\"><caption>Component preview; no measured results supplied</caption><thead><tr><th scope=\"col\">Metric</th><th scope=\"col\">Rules only</th><th scope=\"col\">Gemini only</th><th scope=\"col\">Hybrid (shared Gemini call)</th></tr></thead><tbody><tr><th scope=\"row\">Median latency</th><td>Unavailable</td><td>Unavailable</td><td>Unavailable</td></tr></tbody></table></div>",
+      "css": ".ds-table-hint{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;font-size:12px;line-height:1.7;color:var(--muted)}.ds-scroll{overflow-x:auto;border:1px solid var(--border-secondary);border-radius:var(--radius-sm);scrollbar-width:thin}.ds-scroll:focus-visible{outline:2px solid var(--focus);outline-offset:3px}.ds-table{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;min-width:640px;width:100%;table-layout:fixed;border-collapse:collapse;text-align:left;font-size:12px;line-height:1.6;overflow-wrap:normal;font-variant-numeric:tabular-nums}.ds-table th,.ds-table td{padding:13px 14px;border-bottom:1px solid var(--border-secondary)}.ds-table th:first-child{width:180px}.ds-table td{white-space:nowrap;color:var(--secondary)}.ds-table thead th{font-weight:500;color:var(--muted);background:#171126}.ds-table th[scope=row]{font-weight:500;color:var(--secondary)}.ds-table tbody tr:last-child>*{border-bottom:0}.ds-table tbody tr:hover{background:#18112A}.ds-table caption{text-align:left;padding-block:12px;color:var(--muted)}@media(prefers-reduced-motion:reduce){.ds-scroll{transition:none;animation:none;scroll-behavior:auto}.ds-table{transition:none;animation:none;scroll-behavior:auto}.ds-table-hint{transition:none;animation:none;scroll-behavior:auto}}"
+    },
+    {
+      "name": "Scam DNA fingerprint",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Twelve source curves; active bands require actual tactics. This preview supplies no assessment.",
+      "html": "<section class=\"ds-dna\"><h2>Scam DNA</h2><svg class=\"ds-fingerprint\" viewBox=\"0 0 116 140\" role=\"img\" aria-label=\"Unclassified fingerprint shape; no assessment supplied\"><path d=\"M8 126 C11 110 8 90 8 65 C8 8 108 8 108 65 C108 90 102 113 96 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M11.5 126 C14.5 110 11.5 90 11.5 65 C11.5 12 104.5 12 104.5 65 C104.5 90 98.5 113 92.5 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M15 126 C18 110 15 90 15 65 C15 16 101 16 101 65 C101 90 95 113 89 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M18.5 126 C21.5 110 18.5 90 18.5 65 C18.5 20 97.5 20 97.5 65 C97.5 90 91.5 113 85.5 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M22 126 C25 110 22 90 22 65 C22 24 94 24 94 65 C94 90 88 113 82 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M25.5 126 C28.5 110 25.5 90 25.5 65 C25.5 28 90.5 28 90.5 65 C90.5 90 84.5 113 78.5 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M29 126 C32 110 29 90 29 65 C29 32 87 32 87 65 C87 90 81 113 75 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M32.5 126 C35.5 110 32.5 90 32.5 65 C32.5 36 83.5 36 83.5 65 C83.5 90 77.5 113 71.5 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M36 126 C39 110 36 90 36 65 C36 40 80 40 80 65 C80 90 74 113 68 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M39.5 126 C42.5 110 39.5 90 39.5 65 C39.5 44 76.5 44 76.5 65 C76.5 90 70.5 113 64.5 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M43 126 C46 110 43 90 43 65 C43 48 73 48 73 65 C73 90 67 113 61 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M46.5 126 C49.5 110 46.5 90 46.5 65 C46.5 52 69.5 52 69.5 65 C69.5 90 63.5 113 57.5 130\" fill=\"none\" stroke=\"var(--border-secondary)\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg><p>No tactic assessment supplied in this preview.</p></section>",
+      "css": ".ds-dna{font-family:Geist,Inter,ui-sans-serif,system-ui,sans-serif;color:var(--secondary);background:var(--surface);border:1px solid var(--border-secondary);border-radius:var(--radius);padding:24px}.ds-dna h2{font-size:18px;font-weight:620;line-height:1.35;letter-spacing:-.02em;color:var(--ink)}.ds-dna p{font-size:13px;line-height:1.7}.ds-fingerprint{width:116px;height:140px;color:var(--violet-light)}@media(max-width:767px){.ds-fingerprint{width:90px;height:120px}}@media(max-width:360px){.ds-fingerprint{display:none}}@media(prefers-reduced-motion:reduce){.ds-dna{transition:none;animation:none;scroll-behavior:auto}.ds-fingerprint{transition:none;animation:none;scroll-behavior:auto}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Midnight-purple evidence workspace",
+    "overview": "The owner-pinned identity is a precise application workspace: deep purple solids, violet and magenta accents, compact controls and a custom shield. The scanner and benchmark share this material language. Evidence and defensive actions carry the hierarchy; visual polish must preserve uncertainty, provenance and consent.\n\nThis system is extracted from the current code-led screens, principally `app/globals.css`, the application shell, scanner components and benchmark results. Surface-specific composition remains in `.impeccable/surfaces/scanner.md` and `.impeccable/surfaces/benchmark.md`. This replacement world has no catalog seed provenance.",
+    "keyCharacteristics": [
+      "Midnight-purple solid surfaces with restrained violet and magenta identity accents.",
+      "Geist typography, compact rectangular controls and tabular measurement numerals.",
+      "Semantic risk colors paired with explicit language and grounded evidence.",
+      "Categorical fingerprint bands and coverage bars without invented confidence.",
+      "Visible consent, keyboard focus and truthful unassessed or unavailable states."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Risk Rule",
+        "body": "Critical, high, moderate, low and unknown colors follow the backend's risk state and visible wording. Brand purple and magenta do not encode severity or probability.",
+        "section": "colors"
+      },
+      {
+        "name": "The Evidence Before Color Rule",
+        "body": "Preserve text labels for severity, provider status and coverage categories. A colored bar or band cannot supply evidence missing from the response.",
+        "section": "colors"
+      },
+      {
+        "name": "The Honest Numeral Rule",
+        "body": "Only actual response values and stored benchmark measurements receive numeric emphasis. Nullable risk, undefined denominators and unavailable timings remain explicitly worded.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tonal Depth Rule",
+        "body": "Use solid surfaces and border separation for working content; preserve the existing localized gradients without expanding them into page-wide decoration.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep semantic risk labels and provider states beside their color cues.",
+      "**Do** preserve the single Analyze action, visible consent and clear immediate defensive guidance.",
+      "**Do** use Geist, tabular measurement numerals, tonal panels and the observed spacing rhythm.",
+      "**Do** preserve visible keyboard focus, native form semantics, reduced motion and externally visible table-scroll instructions.",
+      "**Do** keep fingerprint bands and coverage bars tied to actual categorical evidence.",
+      "**Do** preserve explicit uncertainty, provenance, partial benchmark scope and unavailable measurements."
+    ],
+    "donts": [
+      "**Don't** turn the scanner workspace into a marketing hero or add fabricated activity, results or trends.",
+      "**Don't** present heuristic risk as fraud probability or trust-check completion as identity verification.",
+      "**Don't** linkify suspect destinations or obscure existing consent and provider disclosures.",
+      "**Don't** convert missing, failed or unexecuted benchmark cases into negative classifications.",
+      "**Don't** remove the self-hosted Geist font's recorded provenance or accompanying SIL Open Font License."
+    ]
+  }
+}

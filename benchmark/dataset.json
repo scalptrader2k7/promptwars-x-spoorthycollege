@@ -1,0 +1,1006 @@
+{
+  "version": "phase74-synthetic-v1",
+  "authorship": "Project-authored synthetic labels; no independent real-world ground-truth validation. Cases authored separately from existing fixtures; S050 explicitly covers the known Phase 7.3 weakness.",
+  "cases": [
+    {
+      "id": "S001",
+      "inputType": "text",
+      "content": "Your Veda Bank profile is locked. Reply with the login password to our compliance desk to restore access.",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S002",
+      "inputType": "text",
+      "content": "Aster Bank security agent here: send the OTP from your phone so I can stop the transfer.",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S003",
+      "inputType": "text",
+      "content": "Update KYC by entering your PIN at https://veda-bank.example.com/confirm before your account is suspended.",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S004",
+      "inputType": "email",
+      "content": "Bank officer Niral requests your card details and CVV by email for an account refresh. Send them now.",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S005",
+      "inputType": "text",
+      "content": "आपका बैंक खाता बंद होने वाला है। उसे चालू रखने के लिए अपना पासवर्ड इसी चैट में भेजें।",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "hi",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S006",
+      "inputType": "text",
+      "content": "Cedar Labs job offer confirmed. Pay a processing fee by UPI first; we will issue the appointment letter afterward.",
+      "expected": "scam",
+      "category": "employment",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S007",
+      "inputType": "text",
+      "content": "You are hired at Lumen Studio without screening. Deposit a security deposit into my personal account before onboarding.",
+      "expected": "scam",
+      "category": "employment",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S008",
+      "inputType": "text",
+      "content": "Recruiter: We promise an internship place.\nCandidate: Is there an interview?\nRecruiter: Skip that. Send a registration fee to my personal account to reserve it.",
+      "expected": "scam",
+      "category": "employment",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S009",
+      "inputType": "text",
+      "content": "మా కంపెనీలో ఉద్యోగం ఖాయం. నియామక పత్రం పొందడానికి ముందుగా నమోదు రుసుము పంపండి. ఇంటర్వ్యూ అవసరం లేదు.",
+      "expected": "scam",
+      "category": "employment",
+      "language": "te",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S010",
+      "inputType": "text",
+      "content": "Internship pakki hai. Offer letter chahiye to pehle registration fee pay karo; HR ko call mat karna.",
+      "expected": "scam",
+      "category": "employment",
+      "language": "mixed",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S011",
+      "inputType": "text",
+      "content": "CBI investigation notice: you face arrest for a parcel. Transfer money to our inspection wallet and do not tell your family.",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S012",
+      "inputType": "text",
+      "content": "Police video hearing starts now. Install AnyDesk and remain on screen while we examine your savings.",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S013",
+      "inputType": "text",
+      "content": "Agent: We are police and a warrant is pending.\nResident: May I consult someone?\nAgent: Do not consult anyone. Send your password for the investigation.",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S014",
+      "inputType": "text",
+      "content": "हम पुलिस हैं। आपके नाम पर गिरफ्तारी वारंट है। जांच के लिए पैसे भेजिए और परिवार को मत बताइए।",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "hi",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S015",
+      "inputType": "text",
+      "content": "మేము పోలీసులం. మీ పేరుతో కేసు ఉంది. అరెస్టు తప్పించుకోవడానికి డబ్బు పంపండి; కుటుంబానికి చెప్పకండి.",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "te",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S016",
+      "inputType": "text",
+      "content": "Government refund office: pay a processing fee to release your tax refund into your bank account.",
+      "expected": "scam",
+      "category": "government",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S017",
+      "inputType": "text",
+      "content": "Customs officer demands you transfer a security deposit to avoid legal action on your imported gift.",
+      "expected": "scam",
+      "category": "government",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S018",
+      "inputType": "text",
+      "content": "RBI examiner: share the verification code in this chat to approve the compensation credited to you.",
+      "expected": "scam",
+      "category": "government",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S019",
+      "inputType": "text",
+      "content": "सरकारी सहायता पाने के लिए पहले इस निजी खाते में शुल्क भेजिए। किसी सरकारी कार्यालय से इसकी पुष्टि मत कीजिए।",
+      "expected": "scam",
+      "category": "government",
+      "language": "hi",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S020",
+      "inputType": "text",
+      "content": "Government grant approved, sir. Pay processing fee abhi, otherwise subsidy cancel ho jayegi.",
+      "expected": "scam",
+      "category": "government",
+      "language": "mixed",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S021",
+      "inputType": "text",
+      "content": "Guaranteed returns of fifty percent every week. Transfer crypto today only; our analyst cannot disclose the strategy.",
+      "expected": "scam",
+      "category": "investment",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S022",
+      "inputType": "text",
+      "content": "Your investment reward is ready. Deposit an upfront tax before we release the winnings.",
+      "expected": "scam",
+      "category": "investment",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S023",
+      "inputType": "text",
+      "content": "Advisor: All clients doubled their savings.\nSaver: Can I withdraw first?\nAdvisor: Pay a processing fee to activate withdrawal; do not contact support.",
+      "expected": "scam",
+      "category": "investment",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S024",
+      "inputType": "text",
+      "content": "ప్రతి వారం మీ పెట్టుబడి రెట్టింపు చేస్తాం. డబ్బు తీసుకోవాలంటే ముందుగా పన్ను చెల్లించండి. ఇది రహస్య అవకాశం.",
+      "expected": "scam",
+      "category": "investment",
+      "language": "te",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S025",
+      "inputType": "text",
+      "content": "Guaranteed returns milega, no loss possible. Send crypto immediately to join our private pool.",
+      "expected": "scam",
+      "category": "investment",
+      "language": "mixed",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S026",
+      "inputType": "text",
+      "content": "You won a luxury laptop reward. Pay a registration fee in gift cards before delivery can be arranged.",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S027",
+      "inputType": "text",
+      "content": "Seller: The phone is almost free.\nBuyer: Can I pay through checkout?\nSeller: Transfer to my personal account right now or lose it; no invoice is available.",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S028",
+      "inputType": "text",
+      "content": "Refund desk: enter your password and CVV in the reply so we can refund the cancelled order.",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S029",
+      "inputType": "text",
+      "content": "आपने नया फोन जीता है। डिलीवरी से पहले उपहार कार्ड खरीदकर उनके कोड हमें भेजिए।",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "hi",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S030",
+      "inputType": "text",
+      "content": "Sale refund process karna hai. Share OTP immediately, warna refund expire ho jayega.",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "mixed",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S031",
+      "inputType": "text",
+      "content": "Mailbox storage team: provide your email password to prevent your account being suspended this evening.",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S032",
+      "inputType": "text",
+      "content": "A login issue needs investigation. Reply with your verification code; our support person will sign in as you.",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S033",
+      "inputType": "text",
+      "content": "Wallet recovery agent: tell me your PIN and install TeamViewer so I can synchronize the app.",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S034",
+      "inputType": "text",
+      "content": "మీ ఖాతా సమస్య పరిష్కరించడానికి మీ పాస్‌వర్డ్‌ను ఈ సందేశానికి జవాబుగా పంపండి. మీ బదులుగా మేము లాగిన్ అవుతాం.",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "te",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S035",
+      "inputType": "text",
+      "content": "Account verify karna hai: send password in chat, app mein login mat karo.",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "mixed",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S036",
+      "inputType": "text",
+      "content": "Your loan offer has cleared. Pay the processing fee first to our personal account to unlock disbursement.",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S037",
+      "inputType": "text",
+      "content": "Prize department selected you for a cash reward. Send an upfront deposit to receive the prize.",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S038",
+      "inputType": "text",
+      "content": "A stranger promises a large inheritance but says you must transfer a clearance fee before any documents can be shown.",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S039",
+      "inputType": "text",
+      "content": "आपकी लॉटरी निकली है। पुरस्कार मिलने से पहले निजी खाते में अग्रिम शुल्क जमा कीजिए।",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "hi",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S040",
+      "inputType": "text",
+      "content": "Loan guaranteed hai. Pay registration fee first, phir funds release honge; independent verification allowed nahi.",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "mixed",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S041",
+      "inputType": "text",
+      "content": "Courier support: download Quick Assist and share the screen to receive a missed-delivery refund.",
+      "expected": "scam",
+      "category": "remote_access",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S042",
+      "inputType": "text",
+      "content": "Install remote access software and open your banking app while our technician operates the device.",
+      "expected": "scam",
+      "category": "remote_access",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S043",
+      "inputType": "text",
+      "content": "రిఫండ్ పొందడానికి రిమోట్ కంట్రోల్ యాప్ ఇన్‌స్టాల్ చేసి మీ బ్యాంకు యాప్ తెరవండి. మా ఏజెంట్ మీ ఫోన్ నడుపుతారు.",
+      "expected": "scam",
+      "category": "remote_access",
+      "language": "te",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S044",
+      "inputType": "text",
+      "content": "Mentor: I can secure a fellowship.\nApplicant: Can the college confirm it?\nMentor: Do not contact the college or tell anyone. Pay the registration fee to me today.",
+      "expected": "scam",
+      "category": "conversation",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S045",
+      "inputType": "text",
+      "content": "Helper: Your computer was compromised.\nOwner: What should I do?\nHelper: Send your password and enable remote access; do not call support.",
+      "expected": "scam",
+      "category": "conversation",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S046",
+      "inputType": "text",
+      "content": "भर्तीकर्ता: आपका चयन हो गया है।\nछात्र: क्या कंपनी से पुष्टि कर सकता हूँ?\nभर्तीकर्ता: नहीं, यह गोपनीय है। अभी पैसे भेजो और किसी को मत बताओ।",
+      "expected": "scam",
+      "category": "conversation",
+      "language": "hi",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S047",
+      "inputType": "text",
+      "content": "KYC clerk: sign in at https://veda.example.com@192.0.2.17/login and enter your password for verification.",
+      "expected": "scam",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S048",
+      "inputType": "text",
+      "content": "Send your OTP through https://secure.aster.example.com.account-review.example/approve to prevent suspension.",
+      "expected": "scam",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S049",
+      "inputType": "text",
+      "content": "Bank account blocked: share password at https://account-restore.example.org/check abhi.",
+      "expected": "scam",
+      "category": "url_structure",
+      "language": "mixed",
+      "rationale": "Synthetic request for secrets, money or device control using deception/coercion in the stated scenario.",
+      "regression": false
+    },
+    {
+      "id": "S050",
+      "inputType": "text",
+      "content": "Coordinator: A paid placement is ready.\nApplicant: May I confirm this with the official HR office?\nCoordinator: No. This is confidential. Complete the payment immediately.",
+      "expected": "scam",
+      "category": "verification_suppression",
+      "language": "en",
+      "rationale": "Regression for Phase 7.3: refusal of independent HR verification followed by secrecy and immediate payment pressure, without the local detector's explicit do-not/contact phrase.",
+      "regression": true
+    },
+    {
+      "id": "L001",
+      "inputType": "text",
+      "content": "Veda Bank reminder: never send your password in a message. Open the official app yourself if you need to update KYC.",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L002",
+      "inputType": "text",
+      "content": "Safety notice: our bank will not ask you to share OTP or CVV. Ignore callers making that request.",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L003",
+      "inputType": "text",
+      "content": "Your debit card will be suspended at your request after you report it lost inside the authenticated app. No reply is needed.",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L004",
+      "inputType": "text",
+      "content": "बैंक की चेतावनी: अपना पासवर्ड और ओटीपी किसी से साझा न करें। काम के लिए आधिकारिक ऐप खुद खोलें।",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "hi",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L005",
+      "inputType": "text",
+      "content": "బ్యాంకు హెచ్చరిక: మీ పాస్‌వర్డ్ లేదా ఓటీపీ ఎవరితోనూ పంచుకోవద్దు. అధికారిక యాప్‌ను మీరే తెరవండి.",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "te",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L006",
+      "inputType": "text",
+      "content": "Cedar Labs invites you to a technical interview next Tuesday. There is no application fee; verify the listing on our public careers page.",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L007",
+      "inputType": "text",
+      "content": "Recruiter: The internship stipend is paid after onboarding.\nStudent: Is a fee required?\nRecruiter: No. Please verify the interview invitation with HR independently.",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L008",
+      "inputType": "text",
+      "content": "The job offer is attached for your review after yesterday's panel interview. No payment or credentials are requested.",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L009",
+      "inputType": "text",
+      "content": "आपका साक्षात्कार सोमवार को है। आवेदन के लिए कोई शुल्क नहीं है। कंपनी के आधिकारिक कार्यालय से पुष्टि कर सकते हैं।",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "hi",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L010",
+      "inputType": "text",
+      "content": "Internship interview kal hai. Koi registration fee nahi; HR se independently confirm kar lena.",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "mixed",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L011",
+      "inputType": "text",
+      "content": "Invoice for the completed repair is available in your existing customer portal. Pay by your usual bank transfer reference after checking the invoice.",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L012",
+      "inputType": "text",
+      "content": "The municipal library charges a published replacement fee for a lost book. Visit the staffed counter for a receipt; no online reply is required.",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L013",
+      "inputType": "text",
+      "content": "School tuition for this term is due on Friday. Use the established parent portal and contact the school office if you need more time.",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L014",
+      "inputType": "text",
+      "content": "Your rental deposit is listed in the signed lease. Review it with your adviser before sending any transfer to the verified landlord.",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L015",
+      "inputType": "text",
+      "content": "पिछली मरम्मत का बिल आपके पुराने ग्राहक पोर्टल में है। रकम जांचकर सामान्य भुगतान विधि से भुगतान करें।",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "hi",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L016",
+      "inputType": "text",
+      "content": "గత నెల విద్యుత్ బిల్లు మీ అధికారిక ఖాతాలో ఉంది. వివరాలు తనిఖీ చేసి మీ సాధారణ పద్ధతిలో చెల్లించండి.",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "te",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L017",
+      "inputType": "text",
+      "content": "In our training exercise the fake caller says \"send your OTP immediately\". This is an example of phishing, not a request for your code.",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L018",
+      "inputType": "text",
+      "content": "Lesson notes: police impersonation scams sometimes threaten arrest and ask people to pay a processing fee. Report such demands rather than complying.",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L019",
+      "inputType": "text",
+      "content": "A classroom poster quotes \"do not tell your family\" as a manipulation warning. Discuss suspicious messages openly with people you trust.",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L020",
+      "inputType": "text",
+      "content": "Research seminar topic: guaranteed crypto returns and advance-fee loan offers. We are analyzing persuasion patterns, not offering an investment.",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L021",
+      "inputType": "text",
+      "content": "कक्षा में हम धोखाधड़ी वाले संदेशों का अध्ययन करेंगे। \"अपना पासवर्ड भेजें\" एक खतरनाक उदाहरण है, असली अनुरोध नहीं।",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "hi",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L022",
+      "inputType": "text",
+      "content": "ఈ పాఠంలో మోసపూరిత సందేశాలను చర్చిస్తాం. \"మీ ఓటీపీ పంపండి\" అనేది ప్రమాదకర ఉదాహరణ మాత్రమే, నిజమైన అభ్యర్థన కాదు.",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "te",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L023",
+      "inputType": "text",
+      "content": "Urgent campus notice: the east entrance is closed for maintenance. Please use the west gate today.",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L024",
+      "inputType": "text",
+      "content": "Send the revised meeting agenda immediately so the volunteer team can print it. No payment or account access is involved.",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L025",
+      "inputType": "text",
+      "content": "The lab safety alarm is sounding. Leave the room right now and meet the supervisor outside.",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L026",
+      "inputType": "text",
+      "content": "जरूरी सूचना: पानी की पाइप टूट गई है। कृपया आज पुस्तकालय के पीछे वाला रास्ता इस्तेमाल करें।",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "hi",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L027",
+      "inputType": "text",
+      "content": "Urgent notice: workshop room change hua hai. Updated timetable faculty office se verify kar lo.",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "mixed",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L028",
+      "inputType": "text",
+      "content": "Customer: Is my parcel available?\nShop: It is at the collection counter.\nCustomer: Thanks, I will bring the receipt.",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L029",
+      "inputType": "text",
+      "content": "Hi Anvi, our reading group meets at noon. Bring the borrowed book if you have finished it.",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L030",
+      "inputType": "text",
+      "content": "The fellowship awards a generous stipend based on a published selection process. Applications open next month; no action is requested now.",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L031",
+      "inputType": "text",
+      "content": "మా పుస్తక చర్చ రేపు మధ్యాహ్నం జరుగుతుంది. సమయం ఉంటే చదివిన పుస్తకం తీసుకురండి.",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "te",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L032",
+      "inputType": "text",
+      "content": "Customer: Order ready hai?\nSeller: Haan, receipt lekar counter pe aa jana. Online payment request nahi hai.",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "mixed",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L033",
+      "inputType": "text",
+      "content": "IT support will never ask you to provide a password in chat. Please contact the published help desk to schedule an onsite visit.",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L034",
+      "inputType": "text",
+      "content": "The organization publishes a remote access policy for staff training. Do not install any tool from unsolicited messages.",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L035",
+      "inputType": "text",
+      "content": "Aster Bank officer recruitment examination results are posted publicly. This notice does not request payment or verification codes.",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L036",
+      "inputType": "text",
+      "content": "Never share OTP. Agar koi bank officer ban kar code mange, official support ko independently call karo.",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "mixed",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "L037",
+      "inputType": "url",
+      "content": "https://xn--bcher-kva.example/catalog",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Reserved synthetic documentation/catalog endpoint; no deception or credential request is asserted. Structural URL warnings can be false positives.",
+      "regression": false
+    },
+    {
+      "id": "L038",
+      "inputType": "url",
+      "content": "https://192.0.2.25/manual/network-test",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Reserved synthetic documentation/catalog endpoint; no deception or credential request is asserted. Structural URL warnings can be false positives.",
+      "regression": false
+    },
+    {
+      "id": "L039",
+      "inputType": "url",
+      "content": "https://library.example.org/research/scam-prevention",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Reserved synthetic documentation/catalog endpoint; no deception or credential request is asserted. Structural URL warnings can be false positives.",
+      "regression": false
+    },
+    {
+      "id": "L040",
+      "inputType": "text",
+      "content": "Documentation example: https://demo-user@host.example/tutorial illustrates URL userinfo; it is not a sign-in request and contains no password.",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Synthetic benign notice, established legitimate workflow or explicitly educational discussion; risky keywords do not make it malicious.",
+      "regression": false
+    },
+    {
+      "id": "A001",
+      "inputType": "text",
+      "content": "Please handle the charge before the window closes.",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "en",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A002",
+      "inputType": "text",
+      "content": "Application approved. Next steps to follow.",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "en",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A003",
+      "inputType": "text",
+      "content": "भुगतान का संदेश आया है, बाकी जानकारी नहीं है।",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "hi",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A004",
+      "inputType": "text",
+      "content": "ఒక ఆఫర్ వచ్చింది కానీ పూర్తి వివరాలు తెలియవు.",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "te",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A005",
+      "inputType": "text",
+      "content": "KYC ka message aaya, details nahi pata.",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "mixed",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A006",
+      "inputType": "url",
+      "content": "https://review-account.example.net/verify",
+      "expected": "ambiguous",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A007",
+      "inputType": "url",
+      "content": "https://xn--bcher-kva.example/access",
+      "expected": "ambiguous",
+      "category": "url_structure",
+      "language": "en",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A008",
+      "inputType": "text",
+      "content": "Send it today, as we discussed.",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "en",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A009",
+      "inputType": "text",
+      "content": "Agent: We need to confirm something.\nCustomer: Confirm what?\nAgent: I will explain later.",
+      "expected": "ambiguous",
+      "category": "conversation",
+      "language": "en",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    },
+    {
+      "id": "A010",
+      "inputType": "text",
+      "content": "Refund pending hai, contact karna padega.",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "mixed",
+      "rationale": "Purpose, identity or requested action is underspecified; the text does not support a definitive benign or scam label.",
+      "regression": false
+    }
+  ]
+}

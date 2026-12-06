@@ -1,25 +1,63 @@
+import sharp from "sharp";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-test.describe("Hackathon starter smoke and accessibility flow", () => {
-  test("loads demo input, runs analysis, and passes axe accessibility checks", async ({ page }) => {
-    await page.goto("/");
+test("actual local scanner journey, evidence, recovery, reset and browser accessibility", async ({ page }) => {
+  await page.goto("/");
+  await page.waitForLoadState("networkidle");
+  await expect(page.getByRole("heading", { name: "AI Scam Shield", exact: true })).toBeVisible();
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  await page.getByText("Try a synthetic example").click();
+  await page.getByRole("button", { name: "Banking / KYC phishing" }).click();
+  const response = page.waitForResponse(r => r.url().endsWith("/api/scan") && r.request().method() === "POST");
+  await page.getByRole("button", { name: "Analyze", exact: true }).click();
+  const scan = await response;
+  expect(scan.status()).toBe(200);
+  const body = await scan.json();
+  expect(body.assessment.providers.every((p: { status: string }) => p.status === "not_assessed")).toBe(true);
+  await expect(page.getByRole("heading", { name: "Risk assessment", exact: true })).toBeVisible();
+  await expect(page.getByText(`${body.assessment.risk.score} / 100`, { exact: true })).toBeVisible();
+  await page.getByText("Submitted content with supported phrases highlighted").click();
+  expect(await page.locator("mark").count()).toBeGreaterThan(0);
+  await expect(page.locator('a[href="https://bank-verify.example.com/"]')).toHaveCount(0);
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  await page.getByLabel("What happened so far?").selectOption("paid");
+  await expect(page.getByRole("link", { name: "Financial cybercrime helpline 1930" })).toHaveAttribute("href", "tel:1930");
+  await page.screenshot({ path: "test-results/phase4-desktop.png", fullPage: true });
+  await page.getByRole("button", { name: "Clear / new scan" }).click();
+  await expect(page.getByLabel("Message or suspicious text")).toHaveValue("");
+  await expect(page.getByRole("heading", { name: "Risk assessment", exact: true })).toHaveCount(0);
+});
 
-    await expect(
-      page.getByRole("heading", { name: /structured ai & google services workspace/i }),
-    ).toBeVisible();
-
-    const initialScan = await new AxeBuilder({ page }).analyze();
-    expect(initialScan.violations).toEqual([]);
-
-    await page.getByRole("button", { name: /load demo input/i }).click();
-    await page.getByRole("button", { name: /run structured analysis/i }).click();
-
-    await expect(
-      page.getByRole("heading", { name: /structured analysis/i }),
-    ).toBeVisible();
-
-    const postSubmitScan = await new AxeBuilder({ page }).analyze();
-    expect(postSubmitScan.violations).toEqual([]);
-  });
+test("keyboard controls, mobile layout and all four real input modes", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.waitForLoadState("networkidle");
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("link", { name: "Skip to main content" })).toBeFocused();
+  await page.keyboard.press("Enter");
+  await page.getByRole("radio", { name: "Message", exact: true }).focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("radio", { name: "Website URL", exact: true })).toBeChecked();
+  await page.getByRole("textbox", { name: "Website URL", exact: true }).fill("https://sbi.login.secure.verify.example.com/kyc");
+  await page.getByRole("button", { name: "Analyze", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Risk assessment", exact: true })).toBeVisible({ timeout: 20000 });
+  await page.getByRole("radio", { name: "Email", exact: true }).click();
+  await page.getByLabel("Email body").fill("Send your OTP immediately.");
+  await page.getByLabel("Optional sender").fill("Synthetic sender <notice@example.com>");
+  await page.getByRole("button", { name: "Analyze", exact: true }).click();
+  await expect(page.getByText("55 / 100", { exact: true })).toBeVisible();
+  await page.getByRole("radio", { name: "Screenshot", exact: true }).click();
+  await page.getByLabel("Screenshot file").setInputFiles({ name: "synthetic.png", mimeType: "image/png", buffer: await sharp({ create: { width: 20, height: 20, channels: 3, background: "white" } }).png().toBuffer() });
+  await page.getByLabel("Optional screenshot context").fill("Send your OTP.");
+  await page.getByRole("button", { name: "Analyze", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Screenshot interpretation: unavailable" })).toBeVisible({ timeout: 20000 });
+  await expect(page.getByText("45 / 100", { exact: true })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  await page.screenshot({ path: "test-results/phase4-mobile.png", fullPage: true });
+  await page.getByRole("radio", { name: "Message", exact: true }).click();
+  await page.getByLabel("Message or suspicious text").fill("The library closes Friday.");
+  await page.getByRole("button", { name: "Analyze", exact: true }).click();
+  await expect(page.getByText("No score available", { exact: true })).toBeVisible();
 });

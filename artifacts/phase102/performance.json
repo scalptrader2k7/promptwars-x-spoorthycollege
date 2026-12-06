@@ -1,0 +1,45 @@
+{
+  "environment": {
+    "node": "v24.18.0",
+    "os": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-1334U",
+    "logicalCpus": 12,
+    "memoryGiB": 15.692092895507812
+  },
+  "engine": {
+    "short": {
+      "n": 200,
+      "medianMs": 0.0841000000000065,
+      "p95Ms": 0.25300000000004275,
+      "characters": 51
+    },
+    "large": {
+      "n": 200,
+      "medianMs": 0.23280000000002588,
+      "p95Ms": 0.4381999999999948,
+      "characters": 8000
+    },
+    "conversation": {
+      "n": 200,
+      "medianMs": 0.08535000000000537,
+      "p95Ms": 0.1775000000000091,
+      "characters": 126
+    }
+  },
+  "image": {
+    "n": 20,
+    "medianMs": 34.12384999999995,
+    "p95Ms": 95.20099999999991,
+    "width": 1280,
+    "height": 720,
+    "inputBytes": 4335,
+    "outputBytes": 1700
+  },
+  "client": {
+    "jsAssets": 12,
+    "totalBytes": 750570,
+    "totalGzipBytes": 231081
+  }
+}

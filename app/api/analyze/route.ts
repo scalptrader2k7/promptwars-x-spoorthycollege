@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { analyzeRequestSchema, type AnalyzeRequest, type AnalyzeResponse } from "@/lib/analysis-schema";
+import { analyzeRequestSchema, analyzeResponseSchema, type AnalyzeRequest, type AnalyzeResponse } from "@/lib/analysis-schema";
 import { parseJsonRequest } from "@/lib/api-guard";
 import { runStructuredAnalysis } from "@/lib/gemini";
 
@@ -10,15 +10,26 @@ type Analyzer = (input: AnalyzeRequest) => Promise<AnalyzeResponse>;
 
 export async function handleAnalyzeRequest(
   request: Request,
-  analyze: Analyzer = (input) => runStructuredAnalysis(input),
+  analyze: Analyzer = async (input) => {
+    const result = await runStructuredAnalysis({ ...input, mode: "demo" });
+    result.processing.notice = "Local demonstration only. External scam analysis requires explicit scanner privacy consent.";
+    return result;
+  },
 ) {
   const guarded = await parseJsonRequest(request, analyzeRequestSchema, MAX_ANALYZE_BODY_BYTES);
   if (!guarded.ok) {
     return guarded.response;
   }
 
-  const response = await analyze(guarded.data);
-  return NextResponse.json(response);
+  try {
+    const response = analyzeResponseSchema.parse(await analyze(guarded.data));
+    return NextResponse.json(response, { headers: { "Cache-Control": "no-store" } });
+  } catch {
+    return NextResponse.json(
+      { error: "Local analysis could not be completed. Try again." },
+      { status: 500, headers: { "Cache-Control": "no-store" } },
+    );
+  }
 }
 
 export async function POST(request: Request) {

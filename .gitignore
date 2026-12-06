@@ -4,9 +4,7 @@ node_modules/
 out/
 
 # environment and secrets
-.env
-.env.local
-.env*.local
+.env*
 !.env.example
 
 # test artifacts and caches
@@ -14,4 +12,12 @@ coverage/
 playwright-report/
 test-results/
 *.tsbuildinfo
+.benchmark/
 .DS_Store
+
+# local design diagnostics and release packages (regenerate after final QA)
+.taste-skill/
+.impeccable/review/
+.impeccable/config.local.json
+artifacts/**/*.zip
+npm-debug.log*

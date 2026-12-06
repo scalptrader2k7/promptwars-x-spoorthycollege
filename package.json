@@ -2,6 +2,9 @@
   "name": "hackathon-starter",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -10,19 +13,27 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
+    "benchmark": "node scripts/benchmark.mjs",
     "test:e2e": "playwright test",
+    "test:e2e:production": "playwright test --config playwright.production.config.ts",
+    "test:e2e:failures": "playwright test --config playwright.failure.config.ts",
+    "test:live": "node scripts/live-smoke.mjs",
+    "test:e2e:live": "node scripts/live-e2e.mjs",
     "check": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "@google/genai": "^1.0.0",
-    "firebase": "^11.0.0",
-    "firebase-admin": "^13.0.0",
-    "next": "16.1.6",
+    "@google/genai": "3.7.0",
+    "next": "16.5.0",
+    "protobufjs": "7.6.6",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "zod": "4.3.6"
+    "server-only": "0.0.1",
+    "sharp": "0.35.6",
+    "tldts": "7.6.5",
+    "zod": "4.6.7"
   },
   "devDependencies": {
+    "@next/env": "16.5.0",
     "@axe-core/playwright": "^4.10.2",
     "@playwright/test": "^1.52.0",
     "@tailwindcss/postcss": "4.1.17",
@@ -34,11 +45,12 @@
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "^4.4.1",
     "axe-core": "^4.10.3",
+    "esbuild": "0.28.2",
     "eslint": "^9.26.0",
-    "eslint-config-next": "16.1.6",
+    "eslint-config-next": "16.5.0",
     "jsdom": "^26.1.0",
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3",
-    "vitest": "4.0.15"
+    "vitest": "4.1.12"
   }
 }

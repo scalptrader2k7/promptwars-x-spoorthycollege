@@ -1,0 +1,24 @@
+{
+  "datasetVersion": "phase74-synthetic-v1",
+  "datasetSha256": "4542e4921e2feb49a63c1c514ace031ab8e963b4517c5fa1fdcb943ba15db666",
+  "policySha256": "a1acb298224e098b2c7e85a68d1e36dc8615d835e49e63113649c9a755fa30f5",
+  "composition": {
+    "scam": 50,
+    "legitimate": 40,
+    "ambiguous": 10
+  },
+  "detectorFiles": {
+    "lib/scam/text.ts": "409603097e8267b4eb0a81452732b9f70d243e9a4f0ae9ec7c5372e482867f64",
+    "lib/scam/urls.ts": "e56ccd083aea01a3a14b6b9647da20f8e1ea3bcc9539c381b6274685366539d0",
+    "lib/scam/evidence.ts": "37cc9b36c2e245c80f028eb15a2d998ff9b09ee9993531792b4beb9e9d2381c3",
+    "lib/scam/scoring.ts": "b5933f36f41bdbcf148a60409ce6b2eb4bf8dbf9661baec828cb93adc9b8761f",
+    "lib/scam/engine.ts": "87106807a0bd21a24428f12b2673e9dd1e94b7491c1ff7aee5c5e6698d08c709",
+    "lib/scam/input.ts": "6817faeaca6af7afabd4648f1b75d49e503dd330eaadc2d9c12e265fa2a2cfd2",
+    "lib/server/gemini-provider.ts": "0c3e8a8fca9982b49a3aac701c696ed3af0595f240b2463884daeb4f10ffca57",
+    "lib/server/scan.ts": "db6f6c36be77dd420551d45926d7d81f447f98c96a8518613e626fb8b0d9ed9f",
+    "lib/server/privacy.ts": "20d53df21170e2e2c0de65cc0c3f01c4e7abbf637ee8d9660bcf959026e8c661",
+    "lib/scam/contracts.ts": "ea91097138d8b6cbdeb2cec7f8e12d3cbadd9b796fa4bc34396966d0dacc4ce3",
+    "lib/scam/scan-contracts.ts": "e6d251ad7794d549c396efdc729d5f04432a2132b47154c067e79fefef5a2732",
+    "lib/server/provider-utils.ts": "8571f0b28da6d6da64e896070f1da71d7a8f6ced15b9cbf8bc2b83ad8365d373"
+  }
+}

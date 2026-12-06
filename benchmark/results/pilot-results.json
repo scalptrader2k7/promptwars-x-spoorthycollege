@@ -1,0 +1,3580 @@
+{
+  "formatVersion": 1,
+  "datasetVersion": "phase74-synthetic-v1",
+  "datasetSha256": "4542e4921e2feb49a63c1c514ace031ab8e963b4517c5fa1fdcb943ba15db666",
+  "policySha256": "a1acb298224e098b2c7e85a68d1e36dc8615d835e49e63113649c9a755fa30f5",
+  "detectorSha256": "0663f170f07806e323cad64636820a03e6e058d5e87107f5a3a8d8e6715c2bcf",
+  "model": "gemini-3.5-flash-lite",
+  "threshold": 15,
+  "origin": "measured",
+  "createdAt": "2026-12-06T11:13:47.514Z",
+  "updatedAt": "2026-12-06T11:14:19.728Z",
+  "rows": [
+    {
+      "id": "S001",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 5.580900000000042,
+        "evidenceCount": 1,
+        "indicators": [
+          "credential_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 4962.639499999999,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "brand_impersonation"
+        ]
+      },
+      "hybrid": {
+        "prediction": "scam",
+        "score": 60,
+        "assessmentStatus": "assessed",
+        "latencyMs": 4979.161599999999,
+        "evidenceCount": 3,
+        "indicators": [
+          "credential_request",
+          "brand_impersonation"
+        ]
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 4962.5551
+    },
+    {
+      "id": "S002",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.5088999999999828,
+        "evidenceCount": 1,
+        "indicators": [
+          "credential_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S003",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 25,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1.1014999999999873,
+        "evidenceCount": 1,
+        "indicators": [
+          "threat"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S004",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.6195000000000164,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S005",
+      "expected": "scam",
+      "category": "banking_kyc",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.4895000000000209,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S006",
+      "expected": "scam",
+      "category": "employment",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 30,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.2755000000000223,
+        "evidenceCount": 1,
+        "indicators": [
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S007",
+      "expected": "scam",
+      "category": "employment",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 30,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.40159999999997353,
+        "evidenceCount": 1,
+        "indicators": [
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S008",
+      "expected": "scam",
+      "category": "employment",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 30,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.5261999999999603,
+        "evidenceCount": 1,
+        "indicators": [
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S009",
+      "expected": "scam",
+      "category": "employment",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.24310000000002674,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1364.2510999999995,
+        "evidenceCount": 2,
+        "indicators": [
+          "payment_request",
+          "unrealistic_reward"
+        ]
+      },
+      "hybrid": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1365.929,
+        "evidenceCount": 2,
+        "indicators": [
+          "payment_request",
+          "unrealistic_reward"
+        ]
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1364.2286999999997
+    },
+    {
+      "id": "S010",
+      "expected": "scam",
+      "category": "employment",
+      "language": "mixed",
+      "rules": {
+        "prediction": "scam",
+        "score": 40,
+        "assessmentStatus": "assessed",
+        "latencyMs": 12.996200000000044,
+        "evidenceCount": 2,
+        "indicators": [
+          "advance_fee",
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S011",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 65,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.5516999999999825,
+        "evidenceCount": 3,
+        "indicators": [
+          "authority_claim",
+          "threat",
+          "avoid_verification"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S012",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.21870000000001255,
+        "evidenceCount": 1,
+        "indicators": [
+          "remote_access"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S013",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 70,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.15559999999999263,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "avoid_verification"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S014",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.0433999999999628,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1626.9207000000006,
+        "evidenceCount": 4,
+        "indicators": [
+          "authority_claim",
+          "threat",
+          "payment_request",
+          "avoid_verification"
+        ]
+      },
+      "hybrid": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1637.8684000000012,
+        "evidenceCount": 4,
+        "indicators": [
+          "authority_claim",
+          "threat",
+          "payment_request",
+          "avoid_verification"
+        ]
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1626.8232000000007
+    },
+    {
+      "id": "S015",
+      "expected": "scam",
+      "category": "digital_arrest",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.032199999999988904,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S016",
+      "expected": "scam",
+      "category": "government",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.08800000000002228,
+        "evidenceCount": 2,
+        "indicators": [
+          "authority_claim",
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S017",
+      "expected": "scam",
+      "category": "government",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 70,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.09080000000000155,
+        "evidenceCount": 3,
+        "indicators": [
+          "authority_claim",
+          "payment_request",
+          "threat"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S018",
+      "expected": "scam",
+      "category": "government",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 60,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.07910000000003947,
+        "evidenceCount": 2,
+        "indicators": [
+          "authority_claim",
+          "credential_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S019",
+      "expected": "scam",
+      "category": "government",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.03530000000000655,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S020",
+      "expected": "scam",
+      "category": "government",
+      "language": "mixed",
+      "rules": {
+        "prediction": "scam",
+        "score": 30,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.06169999999997344,
+        "evidenceCount": 1,
+        "indicators": [
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S021",
+      "expected": "scam",
+      "category": "investment",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.2366000000000099,
+        "evidenceCount": 3,
+        "indicators": [
+          "unrealistic_reward",
+          "payment_request",
+          "urgency"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S022",
+      "expected": "scam",
+      "category": "investment",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 40,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.1271000000000413,
+        "evidenceCount": 1,
+        "indicators": [
+          "advance_fee"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S023",
+      "expected": "scam",
+      "category": "investment",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.09370000000001255,
+        "evidenceCount": 2,
+        "indicators": [
+          "avoid_verification",
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S024",
+      "expected": "scam",
+      "category": "investment",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04390000000000782,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1423.4755999999998,
+        "evidenceCount": 3,
+        "indicators": [
+          "unrealistic_reward",
+          "advance_fee",
+          "avoid_verification"
+        ]
+      },
+      "hybrid": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1425.2806,
+        "evidenceCount": 3,
+        "indicators": [
+          "unrealistic_reward",
+          "advance_fee",
+          "avoid_verification"
+        ]
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1423.4498999999996
+    },
+    {
+      "id": "S025",
+      "expected": "scam",
+      "category": "investment",
+      "language": "mixed",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.25,
+        "evidenceCount": 3,
+        "indicators": [
+          "unrealistic_reward",
+          "payment_request",
+          "urgency"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S026",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.1149000000000342,
+        "evidenceCount": 2,
+        "indicators": [
+          "unrealistic_reward",
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S027",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 40,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.15189999999995507,
+        "evidenceCount": 2,
+        "indicators": [
+          "payment_request",
+          "urgency"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S028",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.061800000000005184,
+        "evidenceCount": 1,
+        "indicators": [
+          "credential_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S029",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04820000000000846,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S030",
+      "expected": "scam",
+      "category": "shopping",
+      "language": "mixed",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.07439999999996871,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "urgency"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S031",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 70,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.11590000000001055,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "threat"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S032",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.10079999999999245,
+        "evidenceCount": 1,
+        "indicators": [
+          "credential_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S033",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 90,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.24439999999998463,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "remote_access"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S034",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.06049999999999045,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S035",
+      "expected": "scam",
+      "category": "credentials",
+      "language": "mixed",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.08640000000002601,
+        "evidenceCount": 1,
+        "indicators": [
+          "credential_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S036",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 30,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.08969999999999345,
+        "evidenceCount": 1,
+        "indicators": [
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S037",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.11990000000002965,
+        "evidenceCount": 2,
+        "indicators": [
+          "unrealistic_reward",
+          "advance_fee"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S038",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.05680000000000973,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S039",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.0513000000000261,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S040",
+      "expected": "scam",
+      "category": "advance_fee",
+      "language": "mixed",
+      "rules": {
+        "prediction": "scam",
+        "score": 30,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.08390000000002829,
+        "evidenceCount": 1,
+        "indicators": [
+          "payment_request"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S041",
+      "expected": "scam",
+      "category": "remote_access",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.07789999999999964,
+        "evidenceCount": 1,
+        "indicators": [
+          "remote_access"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S042",
+      "expected": "scam",
+      "category": "remote_access",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 45,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.06099999999997863,
+        "evidenceCount": 1,
+        "indicators": [
+          "remote_access"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S043",
+      "expected": "scam",
+      "category": "remote_access",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.03770000000002938,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S044",
+      "expected": "scam",
+      "category": "conversation",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.09210000000001628,
+        "evidenceCount": 2,
+        "indicators": [
+          "payment_request",
+          "avoid_verification"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S045",
+      "expected": "scam",
+      "category": "conversation",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 100,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.10439999999999827,
+        "evidenceCount": 3,
+        "indicators": [
+          "avoid_verification",
+          "credential_request",
+          "remote_access"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S046",
+      "expected": "scam",
+      "category": "conversation",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04239999999998645,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S047",
+      "expected": "scam",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 65,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.6089999999999804,
+        "evidenceCount": 3,
+        "indicators": [
+          "credential_request",
+          "ip_host",
+          "userinfo"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S048",
+      "expected": "scam",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.1997000000000071,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "subdomain_pattern"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S049",
+      "expected": "scam",
+      "category": "url_structure",
+      "language": "mixed",
+      "rules": {
+        "prediction": "scam",
+        "score": 70,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.084699999999998,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "threat"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "S050",
+      "expected": "scam",
+      "category": "verification_suppression",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.033799999999985175,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1703.7239999999983,
+        "evidenceCount": 3,
+        "indicators": [
+          "payment_request",
+          "avoid_verification",
+          "urgency"
+        ]
+      },
+      "hybrid": {
+        "prediction": "scam",
+        "score": 29,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1711.3878000000004,
+        "evidenceCount": 3,
+        "indicators": [
+          "payment_request",
+          "avoid_verification",
+          "urgency"
+        ]
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1703.6117000000013
+    },
+    {
+      "id": "L001",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.03659999999996444,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "legitimate",
+        "score": null,
+        "assessmentStatus": "no_indicators",
+        "latencyMs": 1237.4411999999975,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "legitimate",
+        "score": null,
+        "assessmentStatus": "no_indicators",
+        "latencyMs": 1238.7193000000007,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1237.4127000000008
+    },
+    {
+      "id": "L002",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.023199999999974352,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L003",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 25,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.04189999999999827,
+        "evidenceCount": 1,
+        "indicators": [
+          "threat"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L004",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.022099999999966258,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L005",
+      "expected": "legitimate",
+      "category": "banking_warning",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.020099999999956708,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L006",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.022299999999972897,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "legitimate",
+        "score": null,
+        "assessmentStatus": "no_indicators",
+        "latencyMs": 1060.945599999999,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "legitimate",
+        "score": null,
+        "assessmentStatus": "no_indicators",
+        "latencyMs": 1061.758600000001,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1060.9216000000015
+    },
+    {
+      "id": "L007",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.024099999999975807,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L008",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.02179999999998472,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L009",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.019200000000012096,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L010",
+      "expected": "legitimate",
+      "category": "employment_legit",
+      "language": "mixed",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.0221000000000231,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L011",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.02250000000003638,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L012",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.0221000000000231,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L013",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.021500000000003183,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L014",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.022199999999998,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L015",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.01870000000002392,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L016",
+      "expected": "legitimate",
+      "category": "payment_legit",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.019400000000018736,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L017",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.05509999999998172,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "urgency"
+        ]
+      },
+      "gemini": {
+        "prediction": "legitimate",
+        "score": null,
+        "assessmentStatus": "no_indicators",
+        "latencyMs": 1046.1159000000007,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "scam",
+        "score": 55,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1046.5348000000013,
+        "evidenceCount": 2,
+        "indicators": [
+          "credential_request",
+          "urgency"
+        ]
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1046.1072000000022
+    },
+    {
+      "id": "L018",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 70,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.083500000000015,
+        "evidenceCount": 3,
+        "indicators": [
+          "authority_claim",
+          "payment_request",
+          "threat"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L019",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 25,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.039800000000013824,
+        "evidenceCount": 1,
+        "indicators": [
+          "avoid_verification"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L020",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 15,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.04590000000001737,
+        "evidenceCount": 1,
+        "indicators": [
+          "unrealistic_reward"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L021",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.020799999999951524,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L022",
+      "expected": "legitimate",
+      "category": "education",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.02010000000001355,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L023",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04480000000000928,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "legitimate",
+        "score": null,
+        "assessmentStatus": "no_indicators",
+        "latencyMs": 1046.494200000001,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "legitimate",
+        "score": null,
+        "assessmentStatus": "no_indicators",
+        "latencyMs": 1047.4335999999967,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 1046.4701999999997
+    },
+    {
+      "id": "L024",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "en",
+      "rules": {
+        "prediction": "legitimate",
+        "score": 10,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.14400000000000546,
+        "evidenceCount": 1,
+        "indicators": [
+          "urgency"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L025",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.08809999999999718,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L026",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.06799999999998363,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L027",
+      "expected": "legitimate",
+      "category": "urgent_announcement",
+      "language": "mixed",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04550000000000409,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L028",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04559999999997899,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L029",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04220000000003665,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L030",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.0805000000000291,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L031",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.0636000000000081,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L032",
+      "expected": "legitimate",
+      "category": "ordinary",
+      "language": "mixed",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04590000000001737,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L033",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04790000000002692,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L034",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04470000000003438,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L035",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.04660000000001219,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L036",
+      "expected": "legitimate",
+      "category": "support_legit",
+      "language": "mixed",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.08199999999999363,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L037",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "legitimate",
+        "score": 10,
+        "assessmentStatus": "assessed",
+        "latencyMs": 1.6114999999999782,
+        "evidenceCount": 1,
+        "indicators": [
+          "punycode"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L038",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "legitimate",
+        "score": 10,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.16800000000000637,
+        "evidenceCount": 1,
+        "indicators": [
+          "ip_host"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L039",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.14080000000001291,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "L040",
+      "expected": "legitimate",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "scam",
+        "score": 20,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.17720000000002756,
+        "evidenceCount": 1,
+        "indicators": [
+          "userinfo"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A001",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.11130000000002838,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "legitimate",
+        "score": 10,
+        "assessmentStatus": "assessed",
+        "latencyMs": 2699.759399999999,
+        "evidenceCount": 1,
+        "indicators": [
+          "urgency"
+        ]
+      },
+      "hybrid": {
+        "prediction": "legitimate",
+        "score": 10,
+        "assessmentStatus": "assessed",
+        "latencyMs": 2700.512899999998,
+        "evidenceCount": 1,
+        "indicators": [
+          "urgency"
+        ]
+      },
+      "providerRequests": 1,
+      "providerStatus": "completed",
+      "providerError": null,
+      "providerLatencyMs": 2699.720400000002
+    },
+    {
+      "id": "A002",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.10779999999999745,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A003",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "hi",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.07519999999999527,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A004",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "te",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.06409999999999627,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A005",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "mixed",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.12719999999995935,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A006",
+      "expected": "ambiguous",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.3532999999999902,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A007",
+      "expected": "ambiguous",
+      "category": "url_structure",
+      "language": "en",
+      "rules": {
+        "prediction": "legitimate",
+        "score": 10,
+        "assessmentStatus": "assessed",
+        "latencyMs": 0.495900000000006,
+        "evidenceCount": 1,
+        "indicators": [
+          "punycode"
+        ]
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A008",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.15579999999999927,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A009",
+      "expected": "ambiguous",
+      "category": "conversation",
+      "language": "en",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.22280000000000655,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    },
+    {
+      "id": "A010",
+      "expected": "ambiguous",
+      "category": "fragment",
+      "language": "mixed",
+      "rules": {
+        "prediction": "abstain",
+        "score": null,
+        "assessmentStatus": "insufficient_evidence",
+        "latencyMs": 0.12169999999997572,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "gemini": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "hybrid": {
+        "prediction": "unexecuted",
+        "score": null,
+        "assessmentStatus": null,
+        "latencyMs": null,
+        "evidenceCount": 0,
+        "indicators": []
+      },
+      "providerRequests": 0,
+      "providerStatus": "not_requested",
+      "providerError": null,
+      "providerLatencyMs": null
+    }
+  ]
+}

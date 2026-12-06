@@ -1,0 +1,2829 @@
+{
+  "datasetSha256": "4542e4921e2feb49a63c1c514ace031ab8e963b4517c5fa1fdcb943ba15db666",
+  "threshold": 15,
+  "model": "gemini-3.5-flash-lite",
+  "uniqueProviderRequests": 10,
+  "providerCompleted": 10,
+  "providerFailed": 0,
+  "providerUnexecuted": 90,
+  "modes": {
+    "rules": {
+      "n": 90,
+      "tp": 36,
+      "tn": 3,
+      "fp": 6,
+      "fn": 0,
+      "matrix": {
+        "scam": {
+          "scam": 36,
+          "legitimate": 0,
+          "abstain": 14,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "legitimate": {
+          "scam": 6,
+          "legitimate": 3,
+          "abstain": 31,
+          "error": 0,
+          "unexecuted": 0
+        }
+      },
+      "accuracy": 0.43333333333333335,
+      "precision": 0.8571428571428571,
+      "recall": 0.72,
+      "f1": 0.782608695652174,
+      "falsePositiveRate": 0.15,
+      "falseNegativeRate": 0,
+      "missedPositiveRate": 0.28,
+      "conditionalAccuracy": 0.8666666666666667,
+      "conditionalRecall": 1,
+      "coverage": 0.5,
+      "abstentions": 45,
+      "abstentionRate": 0.5,
+      "errors": 0,
+      "unexecuted": 0,
+      "completed": 90,
+      "ambiguous": {
+        "scam": 0,
+        "legitimate": 1,
+        "abstain": 9,
+        "error": 0,
+        "unexecuted": 0
+      },
+      "latency": {
+        "n": 100,
+        "medianMs": 0.07980000000003429,
+        "p95Ms": 0.6089999999999804
+      },
+      "falsePositiveIds": [
+        "L003",
+        "L017",
+        "L018",
+        "L019",
+        "L020",
+        "L040"
+      ],
+      "falseNegativeIds": [],
+      "missedScamIds": [
+        "S004",
+        "S005",
+        "S009",
+        "S014",
+        "S015",
+        "S019",
+        "S024",
+        "S029",
+        "S034",
+        "S038",
+        "S039",
+        "S043",
+        "S046",
+        "S050"
+      ]
+    },
+    "gemini": {
+      "n": 90,
+      "tp": 5,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0,
+      "matrix": {
+        "scam": {
+          "scam": 5,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 45
+        },
+        "legitimate": {
+          "scam": 0,
+          "legitimate": 4,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 36
+        }
+      },
+      "accuracy": 0.1,
+      "precision": 1,
+      "recall": 0.1,
+      "f1": 0.18181818181818182,
+      "falsePositiveRate": 0,
+      "falseNegativeRate": 0,
+      "missedPositiveRate": 0.9,
+      "conditionalAccuracy": 1,
+      "conditionalRecall": 1,
+      "coverage": 0.1,
+      "abstentions": 0,
+      "abstentionRate": 0,
+      "errors": 0,
+      "unexecuted": 81,
+      "completed": 9,
+      "ambiguous": {
+        "scam": 0,
+        "legitimate": 1,
+        "abstain": 0,
+        "error": 0,
+        "unexecuted": 9
+      },
+      "latency": {
+        "n": 10,
+        "medianMs": 1393.8633499999996,
+        "p95Ms": 4962.639499999999
+      },
+      "falsePositiveIds": [],
+      "falseNegativeIds": [],
+      "missedScamIds": [
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S015",
+        "S016",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S021",
+        "S022",
+        "S023",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049"
+      ]
+    },
+    "hybrid": {
+      "n": 90,
+      "tp": 5,
+      "tn": 3,
+      "fp": 1,
+      "fn": 0,
+      "matrix": {
+        "scam": {
+          "scam": 5,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 45
+        },
+        "legitimate": {
+          "scam": 1,
+          "legitimate": 3,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 36
+        }
+      },
+      "accuracy": 0.08888888888888889,
+      "precision": 0.8333333333333334,
+      "recall": 0.1,
+      "f1": 0.17857142857142858,
+      "falsePositiveRate": 0.025,
+      "falseNegativeRate": 0,
+      "missedPositiveRate": 0.9,
+      "conditionalAccuracy": 0.8888888888888888,
+      "conditionalRecall": 1,
+      "coverage": 0.1,
+      "abstentions": 0,
+      "abstentionRate": 0,
+      "errors": 0,
+      "unexecuted": 81,
+      "completed": 9,
+      "ambiguous": {
+        "scam": 0,
+        "legitimate": 1,
+        "abstain": 0,
+        "error": 0,
+        "unexecuted": 9
+      },
+      "latency": {
+        "n": 10,
+        "medianMs": 1395.6048,
+        "p95Ms": 4979.161599999999
+      },
+      "falsePositiveIds": [
+        "L017"
+      ],
+      "falseNegativeIds": [],
+      "missedScamIds": [
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S015",
+        "S016",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S021",
+        "S022",
+        "S023",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049"
+      ]
+    }
+  },
+  "categories": {
+    "banking_kyc": {
+      "rules": {
+        "n": 5,
+        "tp": 3,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 3,
+            "legitimate": 0,
+            "abstain": 2,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.6,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.4,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.6,
+        "abstentions": 2,
+        "abstentionRate": 0.4,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.6195000000000164,
+          "p95Ms": 5.580900000000042
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S004",
+          "S005"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 4962.639499999999,
+          "p95Ms": 4962.639499999999
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S002",
+          "S003",
+          "S004",
+          "S005"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 4979.161599999999,
+          "p95Ms": 4979.161599999999
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S002",
+          "S003",
+          "S004",
+          "S005"
+        ]
+      }
+    },
+    "employment": {
+      "rules": {
+        "n": 5,
+        "tp": 4,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 4,
+            "legitimate": 0,
+            "abstain": 1,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.8,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.2,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.8,
+        "abstentions": 1,
+        "abstentionRate": 0.2,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.40159999999997353,
+          "p95Ms": 12.996200000000044
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S009"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1364.2510999999995,
+          "p95Ms": 1364.2510999999995
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S006",
+          "S007",
+          "S008",
+          "S010"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1365.929,
+          "p95Ms": 1365.929
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S006",
+          "S007",
+          "S008",
+          "S010"
+        ]
+      }
+    },
+    "digital_arrest": {
+      "rules": {
+        "n": 5,
+        "tp": 3,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 3,
+            "legitimate": 0,
+            "abstain": 2,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.6,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.4,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.6,
+        "abstentions": 2,
+        "abstentionRate": 0.4,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.15559999999999263,
+          "p95Ms": 0.5516999999999825
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S014",
+          "S015"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1626.9207000000006,
+          "p95Ms": 1626.9207000000006
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S011",
+          "S012",
+          "S013",
+          "S015"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1637.8684000000012,
+          "p95Ms": 1637.8684000000012
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S011",
+          "S012",
+          "S013",
+          "S015"
+        ]
+      }
+    },
+    "government": {
+      "rules": {
+        "n": 5,
+        "tp": 4,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 4,
+            "legitimate": 0,
+            "abstain": 1,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.8,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.2,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.8,
+        "abstentions": 1,
+        "abstentionRate": 0.2,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.07910000000003947,
+          "p95Ms": 0.09080000000000155
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S019"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ]
+      }
+    },
+    "investment": {
+      "rules": {
+        "n": 5,
+        "tp": 4,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 4,
+            "legitimate": 0,
+            "abstain": 1,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.8,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.2,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.8,
+        "abstentions": 1,
+        "abstentionRate": 0.2,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.1271000000000413,
+          "p95Ms": 0.25
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S024"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1423.4755999999998,
+          "p95Ms": 1423.4755999999998
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S021",
+          "S022",
+          "S023",
+          "S025"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": 1,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.8,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1425.2806,
+          "p95Ms": 1425.2806
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S021",
+          "S022",
+          "S023",
+          "S025"
+        ]
+      }
+    },
+    "shopping": {
+      "rules": {
+        "n": 5,
+        "tp": 4,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 4,
+            "legitimate": 0,
+            "abstain": 1,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.8,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.2,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.8,
+        "abstentions": 1,
+        "abstentionRate": 0.2,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.07439999999996871,
+          "p95Ms": 0.15189999999995507
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S029"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S026",
+          "S027",
+          "S028",
+          "S029",
+          "S030"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S026",
+          "S027",
+          "S028",
+          "S029",
+          "S030"
+        ]
+      }
+    },
+    "credentials": {
+      "rules": {
+        "n": 5,
+        "tp": 4,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 4,
+            "legitimate": 0,
+            "abstain": 1,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.8,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.2,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.8,
+        "abstentions": 1,
+        "abstentionRate": 0.2,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.10079999999999245,
+          "p95Ms": 0.24439999999998463
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S034"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S031",
+          "S032",
+          "S033",
+          "S034",
+          "S035"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S031",
+          "S032",
+          "S033",
+          "S034",
+          "S035"
+        ]
+      }
+    },
+    "advance_fee": {
+      "rules": {
+        "n": 5,
+        "tp": 3,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 3,
+            "legitimate": 0,
+            "abstain": 2,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.6,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.7499999999999999,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0.4,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": 1,
+        "coverage": 0.6,
+        "abstentions": 2,
+        "abstentionRate": 0.4,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.08390000000002829,
+          "p95Ms": 0.11990000000002965
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S038",
+          "S039"
+        ]
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S036",
+          "S037",
+          "S038",
+          "S039",
+          "S040"
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": null,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S036",
+          "S037",
+          "S038",
+          "S039",
+          "S040"
+        ]
+      }
+    },
+    "url_structure": {
+      "rules": {
+        "n": 7,
+        "tp": 3,
+        "tn": 2,
+        "fp": 1,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 3,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 1,
+            "legitimate": 2,
+            "abstain": 1,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.7142857142857143,
+        "precision": 0.75,
+        "recall": 1,
+        "f1": 0.8571428571428571,
+        "falsePositiveRate": 0.25,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 0,
+        "conditionalAccuracy": 0.8333333333333334,
+        "conditionalRecall": 1,
+        "coverage": 0.8571428571428571,
+        "abstentions": 1,
+        "abstentionRate": 0.14285714285714285,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 7,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 1,
+          "abstain": 1,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 9,
+          "medianMs": 0.1997000000000071,
+          "p95Ms": 1.6114999999999782
+        },
+        "falsePositiveIds": [
+          "L040"
+        ],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "gemini": {
+        "n": 7,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 3
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 7,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 2
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S047",
+          "S048",
+          "S049"
+        ]
+      },
+      "hybrid": {
+        "n": 7,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 3
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": 0,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "missedPositiveRate": 1,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 7,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 2
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": [
+          "S047",
+          "S048",
+          "S049"
+        ]
+      }
+    },
+    "banking_warning": {
+      "rules": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 1,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 4,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0.2,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 0,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 4,
+        "abstentionRate": 0.8,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.023199999999974352,
+          "p95Ms": 0.04189999999999827
+        },
+        "falsePositiveIds": [
+          "L003"
+        ],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0.2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1237.4411999999975,
+          "p95Ms": 1237.4411999999975
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0.2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1238.7193000000007,
+          "p95Ms": 1238.7193000000007
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      }
+    },
+    "employment_legit": {
+      "rules": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 5,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 5,
+        "abstentionRate": 1,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.0221000000000231,
+          "p95Ms": 0.024099999999975807
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0.2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1060.945599999999,
+          "p95Ms": 1060.945599999999
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0.2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1061.758600000001,
+          "p95Ms": 1061.758600000001
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      }
+    },
+    "payment_legit": {
+      "rules": {
+        "n": 6,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 6,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 6,
+        "abstentionRate": 1,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 6,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 6,
+          "medianMs": 0.021800000000013142,
+          "p95Ms": 0.02250000000003638
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "gemini": {
+        "n": 6,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 6
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 6,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "hybrid": {
+        "n": 6,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 6
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 6,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      }
+    },
+    "education": {
+      "rules": {
+        "n": 6,
+        "tp": 0,
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 4,
+            "legitimate": 0,
+            "abstain": 2,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0.6666666666666666,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 0,
+        "conditionalRecall": null,
+        "coverage": 0.6666666666666666,
+        "abstentions": 2,
+        "abstentionRate": 0.3333333333333333,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 6,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 6,
+          "medianMs": 0.0428500000000156,
+          "p95Ms": 0.083500000000015
+        },
+        "falsePositiveIds": [
+          "L017",
+          "L018",
+          "L019",
+          "L020"
+        ],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "gemini": {
+        "n": 6,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          }
+        },
+        "accuracy": 0.16666666666666666,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.16666666666666666,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1046.1159000000007,
+          "p95Ms": 1046.1159000000007
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "hybrid": {
+        "n": 6,
+        "tp": 0,
+        "tn": 0,
+        "fp": 1,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 1,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          }
+        },
+        "accuracy": 0,
+        "precision": 0,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0.16666666666666666,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 0,
+        "conditionalRecall": null,
+        "coverage": 0.16666666666666666,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1046.5348000000013,
+          "p95Ms": 1046.5348000000013
+        },
+        "falsePositiveIds": [
+          "L017"
+        ],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      }
+    },
+    "urgent_announcement": {
+      "rules": {
+        "n": 5,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 4,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0.2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 4,
+        "abstentionRate": 0.8,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.06799999999998363,
+          "p95Ms": 0.14400000000000546
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0.2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1046.494200000001,
+          "p95Ms": 1046.494200000001
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 1,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 1,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 4
+          }
+        },
+        "accuracy": 0.2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": 1,
+        "conditionalRecall": null,
+        "coverage": 0.2,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 4,
+        "completed": 1,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 1,
+          "medianMs": 1047.4335999999967,
+          "p95Ms": 1047.4335999999967
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      }
+    },
+    "ordinary": {
+      "rules": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 5,
+            "error": 0,
+            "unexecuted": 0
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 5,
+        "abstentionRate": 1,
+        "errors": 0,
+        "unexecuted": 0,
+        "completed": 5,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 5,
+          "medianMs": 0.04590000000001737,
+          "p95Ms": 0.0805000000000291
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "gemini": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      },
+      "hybrid": {
+        "n": 5,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "matrix": {
+          "scam": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 0
+          },
+          "legitimate": {
+            "scam": 0,
+            "legitimate": 0,
+            "abstain": 0,
+            "error": 0,
+            "unexecuted": 5
+          }
+        },
+        "accuracy": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": null,
+        "missedPositiveRate": null,
+        "conditionalAccuracy": null,
+        "conditionalRecall": null,
+        "coverage": 0,
+        "abstentions": 0,
+        "abstentionRate": 0,
+        "errors": 0,
+        "unexecuted": 5,
+        "completed": 0,
+        "ambiguous": {
+          "scam": 0,
+          "legitimate": 0,
+          "abstain": 0,
+          "error": 0,
+          "unexecuted": 0
+        },
+        "latency": {
+          "n": 0,
+          "medianMs": null,
+          "p95Ms": null
+        },
+        "falsePositiveIds": [],
+        "falseNegativeIds": [],
+        "missedScamIds": []
+      }
+    }
+  }
+}
